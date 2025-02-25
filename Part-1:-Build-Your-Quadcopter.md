@@ -1,6 +1,6 @@
 - [ ] Lego-like instructions
-- [ ] After populating pager, format for easy visualization
-
+- [ ] Useful to number instructions (easy to reference to)
+- [ ] After populating pager, format for easy visualization (particularly with the pics)
 - [ ] Feel free to organize subparts differently
 
 ## Assembly (Base)

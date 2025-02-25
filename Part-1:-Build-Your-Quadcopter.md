@@ -25,4 +25,4 @@ Use [smoke-stoppers](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Ci
 
 ## Receiver and Flight Controller 
 
-
+Consider pre-binded

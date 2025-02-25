@@ -3,7 +3,6 @@
 
 ## Assembly (Base)
 
-[ ] Lego-like instructions
 [ ] Copy wiki page [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly) and relevant files (pictures etc) to the repository
 [ ] format for easy visualization
 

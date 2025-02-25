@@ -1,12 +1,12 @@
-[ ] Lego-like instructions
+[] Lego-like instructions
 
-[ ] Feel free to organize subparts differently
+[] Feel free to organize subparts differently
 
 ## Assembly (Base)
 
-[ ] Copy wiki page [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly) and relevant files (pictures etc) to the repository
+[] Copy wiki page [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly) and relevant files (pictures etc) to the repository
 
-[ ] format for easy visualization
+[] format for easy visualization
 
 
 ## Power (Motors and ESC)

@@ -15,32 +15,30 @@ Once the drone is assembled and functional, students can engage in hands-on expl
 ### What Can They Explore?
 
 #### 1. Gyroscope and Sensor Feedback in Betaflight
+- See real-time data from the **gyroscope and other sensors in Betaflight**.
 - Observe how tilting the drone affects **gyroscope and accelerometer readings**.
 - Compare sensor data when the drone is **stationary vs. moving on the gimbal**.
 - Test the response when the drone moves **up/down along the z-axis**.
 - Explore how **vibrations from the motors** impact sensor accuracy.
-- See real-time data from the **gyroscope and other sensors in Betaflight**.
 
 #### 2. Motor Response and Thrust Effects
 - Test **motor spin direction** and see how incorrect rotation affects stability.
 - Gradually increase throttle and observe **how the gimbal reacts** to lift forces.
 - Experiment with **different propeller orientations** and observe lift efficiency.
-- Compare how different throttle levels affect **power distribution and z-axis movement**.
-- Introduce **small disturbances (e.g., tapping the frame)** and observe motor corrections.
+- Compare how different throttle levels affect **propeller rotational velocity and z-axis movement**.
 
 #### 3. Radio Control (RC) Inputs and Stability on the Gimbal
-- Apply **roll, pitch, and yaw inputs** and observe how the drone reacts while constrained.
-- Compare how the **flight controller responds to small vs. large control inputs**.
-- Observe **oscillations or unexpected drifts** and relate them to **PID tuning issues**.
-- Test **how adjusting trim settings** impacts control accuracy.
 - Verify that the radio is **properly mapped and responsive in Betaflight**.
+- Apply **roll, pitch, and yaw inputs** and observe how the drone reacts while constrained.
+- Compare how the **drone responds to small vs. large control inputs**.
+- Observe **oscillations or unexpected drifts** and relate them to **PID tuning issues**.
 
 #### 4. Resonance, Oscillations, and System Dynamics
 - Observe how small, repeated inputs can lead to **oscillations in the gimbal**.
 - Experiment with **different throttle levels** and look for resonance effects.
 - Test how **damping (e.g., adding mass or friction to the gimbal)** affects stability.
 - Investigate how **air resistance or external disturbances** influence movement.
-- Explore how **PID tuning changes responsiveness** and reduces unwanted oscillations.
+- Explore how **PID tuning changes responsiveness** and affects (reduces or increases) unwanted oscillations.
 
 #### 5. Short-Circuit Prevention and Power Safety
 - Use a **smoke stopper** to test for short circuits before direct battery connection.
@@ -55,8 +53,9 @@ Once the drone is assembled and functional, students can engage in hands-on expl
 #### 1. Gyroscope and Sensor Feedback
 - *"What happens to the gyroscope readings when you tilt the drone in different directions?"*
 - *"Why does the accelerometer show movement even when the drone isn’t flying?"*
+  - Especially in the Z-axis
 - *"How does movement along the z-axis affect sensor readings?"*
-- *"How do external vibrations affect sensor accuracy?"*
+- *"How do external vibrations affect sensor accuracy and readings?"*
 
 #### 2. Thrust and Lift Mechanics
 - *"What happens when you increase throttle while the drone is constrained in z-motion?"*

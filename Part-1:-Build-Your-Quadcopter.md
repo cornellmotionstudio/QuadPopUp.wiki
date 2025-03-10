@@ -111,6 +111,9 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 6. Before testing the drone
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
 
+> A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation.
+
+
 ## Receiver and Flight Controller 
 
 > Is there anything to include? An introduction? I believe this is already set up.

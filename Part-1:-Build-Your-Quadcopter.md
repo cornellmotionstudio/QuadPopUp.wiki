@@ -96,14 +96,10 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 
 [PROVIDE NEW PICTURE]
 
-3. Solder the motors to the ESC and battery connection.
-* Solder all three wires of each motor to the corresponding pads on the ESC; use the schematic below as a reference[<sup>2</sup>].(https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
+3. Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
+* Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>].(https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
 
-## Overall Schematic 
-![image](https://github.com/user-attachments/assets/fc785f7c-8345-427e-9e7e-5cd3cc469c08)
-
-**Importantly:**
-* 
+[IMAGE OF MOTORS ATTACHED TO CONTROLLER]
 
 4. Attach the propellers
 * Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
@@ -124,5 +120,6 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 
 1. The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
-2. 
-A schematic essentially visualizes how components of an electrical system are connected. In the pop-up, you will only be wiring the motors to the drone, which is a simpler process that won't require a full understanding of the schematic, however, we encourage you to explore our [full electric hardware page](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware)!
+2. The overall schematic, displaying all connections, is below. A schematic essentially visualizes how components of an electrical system are connected. In the pop-up, you will only be wiring the motors to the drone, which is a simpler process that won't require a full understanding of the schematic, however, we encourage you to explore our [full electric hardware page](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware)!
+
+![image](https://github.com/user-attachments/assets/fc785f7c-8345-427e-9e7e-5cd3cc469c08)

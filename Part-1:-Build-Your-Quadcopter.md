@@ -78,38 +78,40 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 
 > SOLDERING KIT?
 
-### Soldering Motors to the ESC (~ 30mins - 1hr)
- - Have students solder motors to the ESC
- - Soldering crash course: Basics + continuity testing
+`Estimated time: 30 minutes to an hour.`
 
 ## Building Instructions
 
 1. Mount the motors to the adapters.
-* Place `M3 x 12` screws through the smaller diameter holes, ensuring the screw head rests inside the indentation
-* Attach the motor to the adapter with the screws provided in the motor kit
+* Place `M3 x 12` screws through the smaller diameter holes, ensuring the screw head rests inside the indentation.
+* Attach the motor to the adapter with the screws provided in the motor kit.
 
 [PROVIDE IMAGE OF UPDATED 3D FRAME]
 
 [NOTE ABOUT CONNECTIVYT TEST; RUN WITH THE SCREWS AND THE MOTOR]
 
 2. Attach the motors to the frame.
-* Using `M3 nuts`, attach the motors to the frame
-* Using zip-ties, align and secure the motors wires __underneath__ the frame arm as pictured
+* Using `M3 nuts`, attach the motors to the frame.
+* Using zip-ties, align and secure the motors wires __underneath__ the frame arm as pictured.
 
 [PROVIDE NEW PICTURE]
 
-3. Solder the motors to the ESC and battery connection
-* Solder all three wires of each motor to the corresponding pads on the ESC; use the schematic on the top of the page and the image below as references.
+3. Solder the motors to the ESC and battery connection.
+* Solder all three wires of each motor to the corresponding pads on the ESC; use the schematic below as a reference[<sup>2</sup>].(https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
 
-[ANNOTATED DIAGRAM]
+## Overall Schematic 
+![image](https://github.com/user-attachments/assets/fc785f7c-8345-427e-9e7e-5cd3cc469c08)
+
+**Importantly:**
+* 
 
 4. Attach the propellers
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction
-* All four should be the same color and shape. Different propellers will result in a malfunctioning drone 
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
+* All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
 5. Concluding 
-* Attach the top plate to the frame with the screws provided in the kit
-* Place the battery on top of the frame and secure it with a battery strap
+* Attach the top plate to the frame with the screws provided in the kit.
+* Place the battery on top of the frame and secure it with a battery strap.
 
 6. Before testing the drone
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
@@ -123,3 +125,4 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 1. The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
 2. 
+A schematic essentially visualizes how components of an electrical system are connected. In the pop-up, you will only be wiring the motors to the drone, which is a simpler process that won't require a full understanding of the schematic, however, we encourage you to explore our [full electric hardware page](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware)!

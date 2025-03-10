@@ -3,8 +3,8 @@
 * Multimeter 
 
 **What is a Continuity Test?**
+
 A continuity test is a method of checking whether an electrical circuit is complete and allows current to flow. It's performed by applying a small voltage across two points in a circuit to see if there's a continuous path for electricity to flow through.
-> A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation.
 
 **Purpose**
 * Detecting short circuits

@@ -9,7 +9,7 @@ Welcome to the Motion Studio! We're thrilled to introduce you to the world of dr
 
 `Estimated time: 30 minutes.`
 
-We'll begin by assembling the frame and attaching the motors[^1]. To begin, you'll need the following:
+We'll begin by assembling the frame and attaching the motors<sup>1</sup>. To begin, you'll need the following:
 
 * **Frame Components:**
   * `1x` Bottom Plate
@@ -28,6 +28,8 @@ We'll begin by assembling the frame and attaching the motors[^1]. To begin, you'
 * `4x` Motors
 
 * `4x` Propellers
+
+## Frame Assembly
 
 __Step 1:__ Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
 
@@ -84,6 +86,7 @@ Use [smoke-stoppers](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Ci
 
 ## Receiver and Flight Controller 
 
-[^1]: The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
-[^2]:
+1. The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
+
+2. 

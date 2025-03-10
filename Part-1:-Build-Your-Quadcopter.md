@@ -56,8 +56,7 @@ __Step 3:__ Screw in the guard extender and motor using the M3 x 10 (might be 12
 <img width="200" alt="frame06" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame06.jpg">
 </p>
 
-
-__Step 4:__ Repeat step 1-3 for each motor
+__Step 4:__ Repeat steps 1 to 3 for each motor.
 
 __Step 5:__ Attach the propeller in the correct orientations (See photo) (swap propellers with another person so you have 2 of one color and 2 of another color) Pay close attention to the direction of the leading edge (the direction the propeller is meant to spin) (also make sure you have 4 of the same types of propellers, different colors, but same type)
 
@@ -86,20 +85,20 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 * Place `M3 x 12` screws through the smaller diameter holes, ensuring the screw head rests inside the indentation.
 * Attach the motor to the adapter with the screws provided in the motor kit.
 
-[PROVIDE IMAGE OF UPDATED 3D FRAME]
+> [PROVIDE IMAGE OF UPDATED 3D FRAME]
 
-[NOTE ABOUT CONNECTIVYT TEST; RUN WITH THE SCREWS AND THE MOTOR]
+> [NOTE ABOUT CONNECTIVYT TEST; RUN WITH THE SCREWS AND THE MOTOR]
 
 2. Attach the motors to the frame.
 * Using `M3 nuts`, attach the motors to the frame.
 * Using zip-ties, align and secure the motors wires __underneath__ the frame arm as pictured.
 
-[PROVIDE NEW PICTURE]
+> [PROVIDE NEW PICTURE]
 
 3. Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 * Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>].(https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
 
-[IMAGE OF MOTORS ATTACHED TO CONTROLLER]
+> [IMAGE OF MOTORS ATTACHED TO CONTROLLER]
 
 4. Attach the propellers
 * Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.

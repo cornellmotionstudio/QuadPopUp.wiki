@@ -87,6 +87,8 @@ Use [smoke-stoppers](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Ci
 ## Receiver and Flight Controller 
 
 
+## Additional Comments
+
 1. The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
 2. 

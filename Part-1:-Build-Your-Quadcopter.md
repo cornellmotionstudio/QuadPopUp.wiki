@@ -9,7 +9,7 @@ Welcome to the Motion Studio! We're thrilled to introduce you to the world of dr
 
 `Estimated time: 30 minutes.`
 
-We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp). To begin, you'll need the following:
+We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments). To begin, you'll need the following:
 
 * **Frame Components:**
   * `1x` Bottom Plate
@@ -74,18 +74,54 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 
 ## Motors and ESC
 
+> (DELETE) [USE SHORT CIRCUIT PREVENTION (SMOKE STOPPPERS)](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Circuit-Available/dp/B088TVVNVM?crid=315V1YFF7MSX4&dib=eyJ2IjoiMSJ9.0ml8ilXaR_BbyTbBuHwsfyBNviNog2e1qQ_rCm-0_rIfrVNN4SyVl7ucD49Zt6n6YKqhakLam5Oxr7lymBmEFOk1NdxEmcFnUQo_BxbD5yL7fFR0of6SboEKM9Mn92Vb2g9ZDv_ktvo0UZVL7FliiR8xiGijKoZEN-v2grrm1ikwzMsNDI6Kq4YHVt2KMbYOswaMo0Fk3NfC6jcH8dYQSl2ffDAIKDbpnkJznx4nH1WtWsjwbZfY5vSEAfOluNH-A99qaMOGd2y5J5iyPbYCrs3fBZxCuphV9FpHalkWFs01OBFjKymLX_J5yfJSGG-W4f9AOHvVx32oL3AI__jefCL1xSGk7o3jpLUM6iER7L5m8BNkeaKJJZ4HMUcgQ2CYeDTumHX2bqBJtyEA-MJ57EJgc1j-A5F-pPLaMSZWiCrPc8UHQH997mMeJY6lMu-R.fliacSj4rtfTZFvGw3gtoXlcg46sde-BpoxdZIqYR3A&dib_tag=se&keywords=smoke+stopper&qid=1738683286&sprefix=smoke+stopp%2Caps%2C126&sr=8-3#customerReviews)
+
+> SOLDERING KIT?
+
 ### Soldering Motors to the ESC (~ 30mins - 1hr)
  - Have students solder motors to the ESC
  - Soldering crash course: Basics + continuity testing
- - Helpful to have a soldering kit on which the students can practice
+
+## Building Instructions
+
+1. Mount the motors to the adapters.
+* Place `M3 x 12` screws through the smaller diameter holes, ensuring the screw head rests inside the indentation
+* Attach the motor to the adapter with the screws provided in the motor kit
+
+[PROVIDE IMAGE OF UPDATED 3D FRAME]
+
+[NOTE ABOUT CONNECTIVYT TEST; RUN WITH THE SCREWS AND THE MOTOR]
+
+2. Attach the motors to the frame.
+* Using `M3 nuts`, attach the motors to the frame
+* Using zip-ties, align and secure the motors wires __underneath__ the frame arm as pictured
+
+[PROVIDE NEW PICTURE]
+
+3. Solder the motors to the ESC and battery connection
+* Solder all three wires of each motor to the corresponding pads on the ESC; use the schematic on the top of the page and the image below as references.
+
+[ANNOTATED DIAGRAM]
+
+4. Attach the propellers
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction
+* All four should be the same color and shape. Different propellers will result in a malfunctioning drone 
+
+5. Concluding 
+* Attach the top plate to the frame with the screws provided in the kit
+* Place the battery on top of the frame and secure it with a battery strap
+
+6. Before testing the drone
+* Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered in the Drone.
+* During the first tests, attach the drone to the gimbal for safety reasons and better observation of the drone's behavior when first testing!
 
 ### Testing Power
 
  - Short-circuit prevention:
-Use [smoke-stoppers](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Circuit-Available/dp/B088TVVNVM?crid=315V1YFF7MSX4&dib=eyJ2IjoiMSJ9.0ml8ilXaR_BbyTbBuHwsfyBNviNog2e1qQ_rCm-0_rIfrVNN4SyVl7ucD49Zt6n6YKqhakLam5Oxr7lymBmEFOk1NdxEmcFnUQo_BxbD5yL7fFR0of6SboEKM9Mn92Vb2g9ZDv_ktvo0UZVL7FliiR8xiGijKoZEN-v2grrm1ikwzMsNDI6Kq4YHVt2KMbYOswaMo0Fk3NfC6jcH8dYQSl2ffDAIKDbpnkJznx4nH1WtWsjwbZfY5vSEAfOluNH-A99qaMOGd2y5J5iyPbYCrs3fBZxCuphV9FpHalkWFs01OBFjKymLX_J5yfJSGG-W4f9AOHvVx32oL3AI__jefCL1xSGk7o3jpLUM6iER7L5m8BNkeaKJJZ4HMUcgQ2CYeDTumHX2bqBJtyEA-MJ57EJgc1j-A5F-pPLaMSZWiCrPc8UHQH997mMeJY6lMu-R.fliacSj4rtfTZFvGw3gtoXlcg46sde-BpoxdZIqYR3A&dib_tag=se&keywords=smoke+stopper&qid=1738683286&sprefix=smoke+stopp%2Caps%2C126&sr=8-3#customerReviews)
 
 ## Receiver and Flight Controller 
 
+> Is there anything to include? An introduction? I believe this is already set up.
 
 ## Additional Comments
 

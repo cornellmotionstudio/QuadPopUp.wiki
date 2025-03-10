@@ -112,12 +112,7 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 * Place the battery on top of the frame and secure it with a battery strap
 
 6. Before testing the drone
-* Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered in the Drone.
-* During the first tests, attach the drone to the gimbal for safety reasons and better observation of the drone's behavior when first testing!
-
-### Testing Power
-
- - Short-circuit prevention:
+* Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
 
 ## Receiver and Flight Controller 
 

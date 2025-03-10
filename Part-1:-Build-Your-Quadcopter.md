@@ -9,7 +9,7 @@ Welcome to the Motion Studio! We're thrilled to introduce you to the world of dr
 
 `Estimated time: 30 minutes.`
 
-We'll begin by assembling the frame and attaching the motors<sup>1</sup>. To begin, you'll need the following:
+We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp). To begin, you'll need the following:
 
 * **Frame Components:**
   * `1x` Bottom Plate

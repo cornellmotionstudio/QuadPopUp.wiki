@@ -98,7 +98,7 @@ Screwing the motors underneath the frame arm:
 
 Introduction to soldering station:
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/Screenshot%202025-03-10%20235843.png?raw=true)
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true)
 
 > If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
 
@@ -135,6 +135,5 @@ Motors soldered onto the frame:
 
 Annotated motor controller to help you visualize the schematic's application:
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/Screenshot%202025-03-10%20235442.png?raw=true)
-
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/annotatedcontroller.png?raw=true)
 

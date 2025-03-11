@@ -38,11 +38,8 @@ A continuity test is a method of checking whether an electrical circuit is compl
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/continuity.png?raw=true)
 
 ## Additional Notes:
-a. Always performing continuity tests before powering a newly built or **modified** drone
+a. Always performing continuity tests before powering a newly built or **modified** drone.
 
-b. Continue using the continuity test to verify solder joints and connections
+b. Continue using the continuity test to verify solder joints and connections.
 
 c. Check all critical points *even if they appear visually correct.*
-
-> If you're unsure about connections, consult the wiring schematic on the [hardware](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware) page
-

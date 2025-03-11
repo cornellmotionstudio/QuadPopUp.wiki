@@ -15,10 +15,11 @@ A continuity test is a method of checking whether an electrical circuit is compl
 ## Performing Continuity Testing on Drones
 1. Ensure Dylan is **powered off** and disconnected from an power source.
 
-2. Set up your multimeter:
+2. Set up your multimeter: 
 
    a. Set your multimeter to continuity mode (often indicated by a sound wave symbol)
-   b. Connect the black probe to the COM port and the red probe to the VΩ port
+
+   b. Connect the black probe to the COM port and the red probe to the VΩ port. **This might have already been done for you. If so, proceed to step 3.**
 
 3. Test the multimeter: Touch the probes together. If you hear a beep, you can move forward to the next step since you've confirmed continuity between the two probes.
 
@@ -26,7 +27,7 @@ A continuity test is a method of checking whether an electrical circuit is compl
 
 *In this image, continuity is alternatively tested through a wire. This procedure is OK as well.*
 
-4. Continue testing continuity in your drone. Place the black probe on one side and the red in the other. Generally, it doesn't matter where your black or red probes are placed unless you're testing the battery.
+4. Continue testing the continuity of your drone. Place the black probe on one side and the red on the other. Generally, it doesn't matter where your black or red probes are placed unless you're testing the battery.
 
    a. If you're testing the battery, you test the negative and positive ends. You shouldn't hear a beep. **If you hear a beep this means your board would short circuit once powered. Re-solder your battery until you no longer hear a beep when testing its continuity.** Check every positive and negative terminal of the power distribution board
 

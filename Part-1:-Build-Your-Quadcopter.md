@@ -93,7 +93,7 @@ Screwing the motors underneath the frame arm:
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/underneath.png?raw=true)
 
 3. Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
-* Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>].(https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
+* Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments).
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/attachedmotors.png?raw=true)
 

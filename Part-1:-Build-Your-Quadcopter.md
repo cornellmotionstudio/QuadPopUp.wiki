@@ -110,7 +110,7 @@ Motors soldered onto the frame:
 * Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
 * All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/examplepropeller.png?raw=true)
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
 5. Concluding 
 * Attach the top plate to the frame with the screws provided in the kit.
 * Place the battery on top of the frame and secure it with a battery strap.

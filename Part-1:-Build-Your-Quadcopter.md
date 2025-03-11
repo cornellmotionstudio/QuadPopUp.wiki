@@ -90,6 +90,7 @@ __Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor ca
 * Using zip-ties, align and secure the motors wires __underneath__ the frame arm.
 
 Screwing the motors underneath the frame arm:
+
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/underneath.png?raw=true)
 
 3. Solder the motors to the Electronic Speed Controller (ESC) and battery connection.

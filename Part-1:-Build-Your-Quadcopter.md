@@ -124,3 +124,9 @@ Screwing the motors underneath the frame arm:
 2. The overall schematic, displaying all connections, is below. A schematic essentially visualizes how components of an electrical system are connected. In the pop-up, you will only be wiring the motors to the drone, which is a simpler process that won't require a full understanding of the schematic, however, we encourage you to explore our [full electric hardware page](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware)!
 
 ![image](https://github.com/user-attachments/assets/fc785f7c-8345-427e-9e7e-5cd3cc469c08)
+
+Annotated motor controller to help you visualize the schematic's application:
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/Screenshot%202025-03-10%20235442.png?raw=true)
+
+

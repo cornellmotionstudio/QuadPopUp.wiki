@@ -34,6 +34,8 @@ A continuity test is a method of checking whether an electrical circuit is compl
 
    c. Check the connection between your motor and the screws. If there is a beeping, it indicates continuity and you must loosen your screws to prevent the motor from overheating 
 
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/continuity.png?raw=true)
+
 ## Additional Notes:
 a. Always performing continuity tests before powering a newly built or **modified** drone
 
@@ -43,5 +45,3 @@ c. Check all critical points *even if they appear visually correct.*
 
 > If you're unsure about connections, consult the wiring schematic on the [hardware](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Electrical-Hardware) page
 
-
-[IMAGE PERFORMING IT]

@@ -1,8 +1,3 @@
-- [ ] Lego-like instructions
-- [ ] Useful to number instructions (easy to reference to)
-- [ ] After populating pager, format for easy visualization (particularly with the pics)
-- [ ] Feel free to organize subparts differently
-
 Welcome to the Motion Studio! We're thrilled to introduce you to the world of drones. This is an experimental experience, so we encourage you to ask any available instructors any questions throughout the building process. We hope you have a great time!
 
 ## Assembly (Base)

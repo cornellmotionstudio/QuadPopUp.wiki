@@ -130,6 +130,26 @@ Motors soldered onto the frame:
 <img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
 </p>
 
+## Finalizing Assembly
+
+### Materials
+* `2x` TPU frame guards
+* `1x` 3D-printed top base
+* `4x` 25mm standoffs
+* `6x` 20mm standoffs
+* `4x` M3x12 screws
+* `4x` M3x10 screws
+* `6x` M3x8 screws
+
+### Building Instructions
+1. Screw in the four 25mm standoffs to the top of the base using 4 M3x10 screws.
+2. Insert 3 20mm standoffs into the empty holes on the bottom of the frame guards.
+3. Insert the frame guards, aligning the top 2 holes with the 25mm standoffs on the bottom base of the drone.
+4. Secure the center of each frame guard using 3 M3x8 screws.
+5. Secure the edges of each frame guard using 4 M3x12 screws.
+6. Mount the top base using 4 M3x8 screws.
+ 
+
 ## Additional Comments
 
 1. The frames we'll be using are 3D printed! [Click here to learn more about the 3D printing process.](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)

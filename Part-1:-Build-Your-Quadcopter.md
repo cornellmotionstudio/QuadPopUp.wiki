@@ -68,7 +68,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 ## Motors and ESC
 
-> (DELETE) [USE SHORT CIRCUIT PREVENTION (SMOKE STOPPPERS)](https://www.amazon.com/VIFLY-ShortSaver-Electronic-Short-Circuit-Available/dp/B088TVVNVM?crid=315V1YFF7MSX4&dib=eyJ2IjoiMSJ9.0ml8ilXaR_BbyTbBuHwsfyBNviNog2e1qQ_rCm-0_rIfrVNN4SyVl7ucD49Zt6n6YKqhakLam5Oxr7lymBmEFOk1NdxEmcFnUQo_BxbD5yL7fFR0of6SboEKM9Mn92Vb2g9ZDv_ktvo0UZVL7FliiR8xiGijKoZEN-v2grrm1ikwzMsNDI6Kq4YHVt2KMbYOswaMo0Fk3NfC6jcH8dYQSl2ffDAIKDbpnkJznx4nH1WtWsjwbZfY5vSEAfOluNH-A99qaMOGd2y5J5iyPbYCrs3fBZxCuphV9FpHalkWFs01OBFjKymLX_J5yfJSGG-W4f9AOHvVx32oL3AI__jefCL1xSGk7o3jpLUM6iER7L5m8BNkeaKJJZ4HMUcgQ2CYeDTumHX2bqBJtyEA-MJ57EJgc1j-A5F-pPLaMSZWiCrPc8UHQH997mMeJY6lMu-R.fliacSj4rtfTZFvGw3gtoXlcg46sde-BpoxdZIqYR3A&dib_tag=se&keywords=smoke+stopper&qid=1738683286&sprefix=smoke+stopp%2Caps%2C126&sr=8-3#customerReviews)
+> Ensure you have short circuit prevention.
 
 > SOLDERING KIT?
 
@@ -130,10 +130,34 @@ Motors soldered onto the frame:
 <img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
 </p>
 
+## Attaching the drone to the gimbal
+
+**Materials**
+
+* `4x` M3 Hex nuts
+* ESC
+  * `4x` M3 Screws (Included inside the ESC box)
+
+1. Insert the `4X` M3 hex hunts on the top of the base.
+2. Insert the ball into the 3D-printed gimbal ball holder. 
+3. Insert the `4x` M3 screws included in the ESC box on the bottom of the base.
+4. Slot the ESC in through on top side of the base, make sure the battery wires are routed through the rectangular hole on the base. 
 
 ## Receiver and Flight Controller 
 
-> Is there anything to include? An introduction? I believe this is already set up.
+**Materials**
+* Flight controller
+  * Connection tire between the ESC and flight controller 
+* Gimbal 
+  * Gimball ball
+  * 3D printed gimbal ball holder
+  * `4x` M3x10 Screws 
+
+1. Plug in the included cable into the ESC connector and flight controller connector. 
+2. Mount the flight controller onto the included M3 standoff screws. Could you make sure the arrow on the flight controller is facing forward/opposite the battery connector?
+3. Secure the entire stack using the 4 M3 hex wires.
+4. Insert the gimbal ball into the 3D-printed gimbal ball holder.
+5. Screw the gimbal ball and holder to the bottom of the base using 4 M3x10 screws.
 
 ## Additional Comments
 

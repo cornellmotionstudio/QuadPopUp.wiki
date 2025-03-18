@@ -52,13 +52,15 @@ __Step 4:__ A `C` in the top right corner should be visible indicating the trans
 
 ## Receiver and Flight Controller 
 
-**Materials**
+### Materials
 * Flight controller
   * Connection tire between the ESC and flight controller 
 * Gimbal 
   * Gimball ball
   * 3D printed gimbal ball holder
   * `4x` M3x10 Screws 
+
+### Building Instructions
 
 1. Plug in the included cable into the ESC connector and flight controller connector. 
 2. Mount the flight controller onto the included M3 standoff screws. Could you make sure the arrow on the flight controller is facing forward/opposite the battery connector?
@@ -68,7 +70,7 @@ __Step 4:__ A `C` in the top right corner should be visible indicating the trans
 
 ## Finalizing Assembly
 
-**Materials**
+### Materials
 * `2x` TPU frame guards
 * `1x` 3D-printed top base
 * `4x` 25mm standoffs
@@ -76,6 +78,8 @@ __Step 4:__ A `C` in the top right corner should be visible indicating the trans
 * `4x` M3x12 screws
 * `4x` M3x10 screws
 * `6x` M3x8 screws
+
+### Building Instructions
 
 1. Screw in the four 25mm standoffs to the top of the base using 4 M3x10 screws.
 2. Insert 3 20mm standoffs into the empty holes on the bottom of the frame guards.

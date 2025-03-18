@@ -1,7 +1,7 @@
 - [ ] Check order of things
 - [ ] Useful to number instructions (easy to reference to)
 
-- place quad on gimbal
+- Placing quad on gimbal
 
 ## Setting Up Betaflight 
 - (~ 30-45 mins)

@@ -14,6 +14,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
   * `4x` Guard Extensions
   * `2x` Guards
 
+* `1x` M3 & M2 Screwdrivers 
+
 * **Screws:**
 
   * `16x` M2x12
@@ -24,24 +26,32 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * `4x` Motors
 
+* `1x` 5/16 Socket wrench
+
 * `4x` Propellers
+
+* `4x` Zip ties
+
+* `1x` Wire cutter 
 
 ## Frame Assembly
 
-__Step 1:__ Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
+0. Before you begin, ensure you have your frame in the correct orientation. 
+
+1. Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
 
 
 <p align="center">
 <img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg">
 </p>
 
-__Step 2:__ Attach the motor to the frame (with the wires pointing along the arm)
+2. Attach the motor to the frame (with the wires pointing along the arm)
 
 <p align="center">
 <img width="400" alt="frame02" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame02.jpg">
 </p>
 
-__Step 3:__ Screw in the guard extender and motor using the M3 x 10 (might be 12, the screws were mixed) hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
+3. Screw in the guard extender and motor using 16 M3x10 hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
 
 <p align="center">
 <img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
@@ -53,19 +63,7 @@ __Step 3:__ Screw in the guard extender and motor using the M3 x 10 (might be 12
 <img width="200" alt="frame06" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame06.jpg">
 </p>
 
-__Step 4:__ Repeat steps 1 to 3 for each motor.
-
-__Step 5:__ Attach the propeller in the correct orientations (See photo) (swap propellers with another person so you have 2 of one color and 2 of another color) Pay close attention to the direction of the leading edge (the direction the propeller is meant to spin) (also make sure you have 4 of the same types of propellers, different colors, but same type)
-
-<p align="center">
-<img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
-</p>
-
-__Step 6:__ Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
-
-<p align="center">
-<img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
-</p>
+4. Repeat steps 1 to 3 for each motor.
 
 
 ## Motors and ESC
@@ -117,6 +115,20 @@ Motors soldered onto the frame:
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
 
 > A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation.
+
+7. Attach the propeller in the correct orientations. Pay close attention to the direction of the leading edge (the direction the propeller is meant to spin); (also make sure you have 4 of the same types of propellers, different colors, but the same type) 
+
+* Use zip ties to keep wires organized. 
+
+<p align="center">
+<img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
+</p>
+
+8. Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
+
+<p align="center">
+<img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
+</p>
 
 
 ## Receiver and Flight Controller 

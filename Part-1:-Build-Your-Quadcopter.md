@@ -108,6 +108,9 @@ Motors soldered onto the frame:
 
 5. Concluding 
 * Attach the top plate to the frame with the screws provided in the kit.
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3384.jpeg?raw=true)
+
 * Place the battery on top of the frame and secure it with a battery strap.
 
 6. Before testing the drone
@@ -149,6 +152,50 @@ Motors soldered onto the frame:
 4. Secure the center of each frame guard using 3 M3x8 screws.
 5. Secure the edges of each frame guard using 4 M3x12 screws.
 6. Mount the top base using 4 M3x8 screws.
+
+## Mounting Drone to Gimbal
+
+**Materials**
+* `4x` M3 Hex nuts
+* ESC
+  * `4x` M3 Screws (Included inside the ESC box)
+
+### Building Instructions
+1. Insert the `4X` M3 hex hunts on the top of the base.
+2. Insert the ball into the 3D-printed gimbal ball holder. 
+3. Insert the `4x` M3 screws included in the ESC box on the bottom of the base.
+4. Slot the ESC in through on top side of the base, make sure the battery wires are routed through the rectangular hole on the base. 
+
+## Receiver and Flight Controller 
+
+### Materials
+* Flight controller
+  * Connection tire between the ESC and flight controller 
+* Gimbal 
+  * Gimball ball
+  * 3D printed gimbal ball holder
+  * `4x` M3x10 Screws 
+
+### Building Instructions
+1. Plug in the included cable into the ESC connector and flight controller connector. 
+2. Mount the flight controller onto the included M3 standoff screws. Could you make sure the arrow on the flight controller is facing forward/opposite the battery connector?
+3. Secure the entire stack using the 4 M3 hex wires.
+4. Insert the gimbal ball into the 3D-printed gimbal ball holder.
+5. Screw the gimbal ball and holder to the bottom of the base using 4 M3x10 screws.
+
+![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/5a666baae66ccb77a0b9fe206809e2d1d74c0dea/images/instruction-images/IMG_3383.jpeg)
+
+6. Attach propellers to the motors.
+
+7. Screw in the guards (pictured below) to the frame.
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3386.jpeg?raw=true)
+
+**Your final drone should look like this!**
+
+![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg)
+
+
  
 
 ## Additional Comments

@@ -38,6 +38,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 0. Before you begin, ensure you have your frame in the correct orientation. 
 
+![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg)
+
 1. Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
 
 
@@ -65,12 +67,11 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 4. Repeat steps 1 to 3 for each motor.
 
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
 
 ## Motors and ESC
 
 > Ensure you have short circuit prevention.
-
-> SOLDERING KIT?
 
 `Estimated time: 30 minutes to an hour.`
 

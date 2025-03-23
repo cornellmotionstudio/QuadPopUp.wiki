@@ -67,8 +67,6 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 4. Repeat steps 1 to 3 for each motor.
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
-
 ## Motors and ESC
 
 > Ensure you have short circuit prevention.
@@ -130,6 +128,8 @@ Motors soldered onto the frame:
 <p align="center">
 <img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
 </p>
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
 
 ## Finalizing Assembly
 

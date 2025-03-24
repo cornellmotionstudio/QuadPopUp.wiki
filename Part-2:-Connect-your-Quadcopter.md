@@ -37,17 +37,16 @@ __Step 4:__ A `C` in the top right corner should be visible indicating the trans
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="30%" height="30%">
 
 ## Controlling the Drone
-### Reference Material
+### Important Controller Buttons
+<img src="https://github.com/user-attachments/assets/afaf0bf2-609d-46ec-87bc-6c60ad69a398" width="45%" height="45%"><br>
+Important buttons on the controller to take note of. _SA_ is used as your arming switch (turns your drone motors on and off) and _SB_ is used as your mode switch. The _Left Gimbal_ and _Right Gimbal_ are used to maneuver the drone while in flight. The _On/Off_ button turns the drone on and off. It must be held for at least 3 seconds to turn on. 
 
-<img src="https://github.com/user-attachments/assets/afaf0bf2-609d-46ec-87bc-6c60ad69a398" width="35%" height="35%"><br>
-Important buttons on the controller to take note of. _SA_ is used as your arming switch (turns your drone motors on and off) and _SB_ is used as your mode switch. The _Left Gimbal_ and _Right Gimbal_ are used to maneuver the drone while in flight. 
-
-<img src="https://github.com/user-attachments/assets/86edd5a7-883e-4309-8a59-81d993f534a2" width="70%" height="70%"><br>
-A controller to drone position mapping diagram. Note how each stick controls each axis and degree of freedom on the drone. 
-
-By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
+### Controller-Drone Mapping
+<img src="https://github.com/user-attachments/assets/86edd5a7-883e-4309-8a59-81d993f534a2" width="90%" height="90%"><br>
+A controller to drone position mapping diagram. Note how each stick controls each axis and degree of freedom on the drone. The left stick controls the throttle and yaw of the drone while the right stick controls the pitch and roll of the drone. More specific behavior is dependent on your drone's flight mode.
 
 ### Flying the Drone
+By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
 __Step 1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
 
@@ -59,7 +58,7 @@ __Step 4:__ Pull the throttle stick all the way down and then push down on the _
 
 __Step 5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the 3D printed leveling tool now. 
 
-__Step 6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the reference material section above for help.
+__Step 6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
 
 

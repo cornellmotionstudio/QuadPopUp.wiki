@@ -33,5 +33,33 @@ __Step 3:__ Select `ExpressLRS` from the tools menu and press enter to load it.
 __Step 4:__ A `C` in the top right corner should be visible indicating the transmitter and receiver are connected and communicating. Additionally, the reciever will be solid green if a connection is made.
 - If there is no connection, ensure that the binding phrase for the controller and transmitter are the same. Additionally, ensure `Model Match` is enabled on both devices with the same ID. 
 
-![Controller](https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg)
-![reciever_green](https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665)
+<img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="33%" height="33%">
+<img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="30%" height="30%">
+
+## Controlling the Drone
+### Reference Material
+
+<img src="https://github.com/user-attachments/assets/afaf0bf2-609d-46ec-87bc-6c60ad69a398" width="35%" height="35%"><br>
+Important buttons on the controller to take note of. _SA_ is used as your arming switch (turns your drone motors on and off) and _SB_ is used as your mode switch. The _Left Gimbal_ and _Right Gimbal_ are used to maneuver the drone while in flight. 
+
+<img src="https://github.com/user-attachments/assets/86edd5a7-883e-4309-8a59-81d993f534a2" width="70%" height="70%"><br>
+A controller to drone position mapping diagram. Note how each stick controls each axis and degree of freedom on the drone. 
+
+By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
+
+### Flying the Drone
+
+__Step 1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
+
+__Step 2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
+
+__Step 3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
+
+__Step 4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
+
+__Step 5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the 3D printed leveling tool now. 
+
+__Step 6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the reference material section above for help.
+
+
+

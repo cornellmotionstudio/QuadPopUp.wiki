@@ -14,6 +14,8 @@
 
 ![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
 
+Download the [BetaFlight Configuration](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
+
 * Brief explanation of pre-loaded firmware and configurations
 
 * 

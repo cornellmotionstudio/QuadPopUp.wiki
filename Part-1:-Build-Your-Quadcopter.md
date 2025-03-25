@@ -146,12 +146,12 @@ Motors soldered onto the frame:
 * `6x` M3x8 screws
 
 ### Building Instructions
-1. Screw in the four 25mm standoffs to the top of the base using 4 M3x10 screws.
-2. Insert 3 20mm standoffs into the empty holes on the bottom of the frame guards.
+1. Screw in the four 25mm standoffs to the top of the base using `4` `M3x10` screws.
+2. Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.
 3. Insert the frame guards, aligning the top 2 holes with the 25mm standoffs on the bottom base of the drone.
-4. Secure the center of each frame guard using 3 M3x8 screws.
-5. Secure the edges of each frame guard using 4 M3x12 screws.
-6. Mount the top base using 4 M3x8 screws.
+4. Secure the center of each frame guard using `3` `M3x8` screws.
+5. Secure the edges of each frame guard using `4` `M3x12` screws.
+6. Mount the top base using `4` `M3x8` screws.
 
 ## Mounting Drone to Gimbal
 

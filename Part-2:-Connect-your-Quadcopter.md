@@ -14,10 +14,53 @@
 
 ![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
 
-Right-click to download the [BetaFlight Configuration](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt).
+Right-click to download the [BetaFlight Configuration File](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt).
+
+**Step 1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
 <p align="center">
-<img width="400"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
+<img width="600"  alt="BetaFlight Image 1" src="https://lh3.googleusercontent.com/gOuWTFJ-VDAYwAaKHMdbxkVZUFQar4AWZ4Gd0lWS69gA5atbdqU9nBTK3eosBm9vg0MScXSFkZADty0oMiM1Rwgzdw=s1280-w1280-h800
+">
+</p>
+
+**Step 2:** Open Betaflight as represented by the icon above.
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
+</p>
+
+**Step 3:** With BetaFlight open, click on the command line interface tab, as represented by the red circle.
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 2" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF2.png">
+</p>
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 3" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF3.png">
+</p>
+
+**Step 4:** With the command-line interface open, select the *Load from file* option, and load the file that you downloaded previously called *PopUp_BF_Config.txt*. 
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">
+</p>
+
+**Step 5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver and its buttons along with the tune on the drone to ensure it works well with the gimbal.
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
+</p>
+
+**Step 6:** Once the program is flashed, the functionality of the receiver can be verified. 
+- Power on the transmitter by holding down the button
+- Plug a battery into the drone
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 6" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF6.png">
+</p>
+
+<p align="center">
+<img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
 
 * Brief explanation of pre-loaded firmware and configurations

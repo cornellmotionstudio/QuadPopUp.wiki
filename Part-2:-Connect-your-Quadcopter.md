@@ -16,7 +16,7 @@
 
 Right-click to download the [BetaFlight Configuration](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt).
 
-![](/images/BF1.png)
+![](images/BF1.png)
 
 * Brief explanation of pre-loaded firmware and configurations
 

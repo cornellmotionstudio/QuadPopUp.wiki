@@ -19,8 +19,7 @@ Right-click to download the [BetaFlight Configuration File](https://downgit.gith
 **Step 1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
 <p align="center">
-<img width="600"  alt="BetaFlight Image 1" src="https://lh3.googleusercontent.com/gOuWTFJ-VDAYwAaKHMdbxkVZUFQar4AWZ4Gd0lWS69gA5atbdqU9nBTK3eosBm9vg0MScXSFkZADty0oMiM1Rwgzdw=s1280-w1280-h800
-">
+<img width="600"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
 </p>
 
 **Step 2:** Open Betaflight as represented by the icon above.

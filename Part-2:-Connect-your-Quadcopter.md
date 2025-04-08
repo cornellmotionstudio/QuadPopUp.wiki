@@ -1,6 +1,5 @@
 - [ ] Check order of things
-- [ ] Useful to number instructions (easy to reference to)
-- Placing quad on gimbal
+- [ ] Placing quad on gimbal
 
 ![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
 

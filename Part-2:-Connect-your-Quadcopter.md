@@ -1,34 +1,43 @@
 - [ ] Check order of things
 - [ ] Useful to number instructions (easy to reference to)
-
 - Placing quad on gimbal
 
-## Setting Up Betaflight 
+![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
+
+## Step 1: Setting Up Betaflight 
 - (~ 30-45 mins)
 - Quick overview of quadcopter aerodynamics
 - Pre-loaded firmware and configurations that work best from our findings
 - Observe gyroscope outputting data in real-time in betaflight & other sensors
 - Students spin up motors to verify that they are spinning in the right direction
 
-> OVERVIEW OF QUADCOPTER AERODYNAMICS FROM THE BOARD; INCLUDE DIGITAL VERSION OF PICTURES 
+**What is BetaFlight?**
 
-![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
+[BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the small computer inside a drone. This computer is called the flight controller, and it’s in charge of keeping the drone stable and flying the way you want it to.
 
-Right-click to download the [BetaFlight Configuration File](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt).
+Imagine the flight controller as the brain of the drone — and Betaflight is the software that tells the brain what to do.
 
-**Step 1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
+With BetaFlight, you can:
+- Set up your drone so it knows how to control the motors.
+- Adjust how it flies, like making it more stable or more agile.
+- Choose flight modes, like auto-leveling or full manual control.
+- Connect a remote control so you can fly it yourself.
+
+BetaFlight is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
+
+**1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
 <p align="center">
 <img width="600"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
 </p>
 
-**Step 2:** Open Betaflight as represented by the icon above.
+**1.2:** Open Betaflight as represented by the icon above.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
 </p>
 
-**Step 3:** With BetaFlight open, click on the command line interface tab, as represented by the red circle.
+**1.3:** With BetaFlight open, click on the command line interface tab, as represented by the red circle.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 2" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF2.png">
@@ -38,19 +47,21 @@ Right-click to download the [BetaFlight Configuration File](https://downgit.gith
 <img width="800"  alt="BetaFlight Image 3" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF3.png">
 </p>
 
-**Step 4:** With the command-line interface open, select the *Load from file* option, and load the file that you downloaded previously called *PopUp_BF_Config.txt*. 
+**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
+
+> Note: If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">
 </p>
 
-**Step 5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver and its buttons along with the tune on the drone to ensure it works well with the gimbal.
+**1.5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver and its buttons along with the tune on the drone to ensure it works well with the gimbal.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
 </p>
 
-**Step 6:** Once the program is flashed, the functionality of the receiver can be verified. 
+**1.6:** Once the program is flashed, the functionality of the receiver can be verified. 
 - Power on the transmitter by holding down the button
 - Plug a battery into the drone
 
@@ -62,25 +73,25 @@ Right-click to download the [BetaFlight Configuration File](https://downgit.gith
 <img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
 
-## Connect RX and RC  
+## Step 2: Connect RX and RC  
 - (~ 15 mins)
 - Connect drone to radio
 - Verify the drone's radio is receiving signals in BetaFlight
 
 ### Connection Check 
-__Step 1:__ Plug your drone to battery and turn on the radio controller.
+__2.1:__ Plug your drone to battery and turn on the radio controller.
 
-__Step 2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)
+__2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)
 
-__Step 3:__ Select `ExpressLRS` from the tools menu and press enter to load it.
+__2.3:__ Select `ExpressLRS` from the tools menu and press enter to load it.
 
-__Step 4:__ A `C` in the top right corner should be visible indicating the transmitter and receiver are connected and communicating. Additionally, the reciever will be solid green if a connection is made.
+__2.4:__ A `C` in the top right corner should be visible indicating the transmitter and receiver are connected and communicating. Additionally, the reciever will be solid green if a connection is made.
 - If there is no connection, ensure that the binding phrase for the controller and transmitter are the same. Additionally, ensure `Model Match` is enabled on both devices with the same ID. 
 
 <img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="46%" height="46%">
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="40%" height="40%">
 
-## Controlling the Drone
+## Step 3: Controlling the Drone
 By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
 For safety purposes, please ensure your __propellors are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.
@@ -98,17 +109,17 @@ A controller to drone position mapping diagram. Note how each stick controls eac
 
 ### Flying the Drone
 
-__Step 1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
+__3.1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
 
-__Step 2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
+__3.2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
 
-__Step 3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
+__3.3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
 
-__Step 4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
+__3.4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
 
-__Step 5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the 3D printed leveling tool now. 
+__3.5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the 3D printed leveling tool now. 
 
-__Step 6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
+__3.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
 
 

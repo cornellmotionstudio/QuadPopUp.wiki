@@ -13,7 +13,7 @@
 
 **What is BetaFlight?**
 
-[BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the small computer inside a drone. This computer is called the flight controller, and it’s in charge of keeping the drone stable and flying the way you want it to.
+[BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
 Imagine the flight controller as the brain of the drone — and Betaflight is the software that tells the brain what to do.
 

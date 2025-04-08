@@ -68,11 +68,11 @@ BetaFlight is used because it gives a lot of control and customization, particul
 > [!NOTE]
 > A Betaflight configuration file is a text file that is a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for optimal performance and stability.
 
+### Verifying Receiver and Transmitter Can Communicate
+
 <p align="center">
 <img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
 </p>
-
-### Verifying Receiver and Transmitter Can Communicate
 
 **1.6:** Once the program is flashed, the functionality of the receiver can be verified. First, turn on the remote controller (transmitter) by holding down the power button and pressing another button at the text prompt. Then, plug a battery into the drone while it is still connected to the BetaFlight configurator. Moving the controller should now change the position of the drone on the screen as in the image above.
 
@@ -86,7 +86,10 @@ BetaFlight is used because it gives a lot of control and customization, particul
 <img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
 
-**1.7:** Enter the motor testing menu.
+> [!CAUTION]
+> Double-check propellers are **removed**. Failure to do so may result in loss of fingers.
+
+**1.7:** Enter the motor menu as shown in the image above, pressing on the "test motor direction" button and proceeding with the steps. Feel free to use your finger to gently determine the direction of the motor. Without the proper motor direction the drone will not be able to fly correctly as intended.
 
 ## Step 2: Connect RX and RC  
 - (~ 15 mins)

@@ -89,7 +89,7 @@ BetaFlight is used because it gives a lot of control and customization, particul
 > [!CAUTION]
 > Double-check propellers are **removed**. Failure to do so may result in loss of fingers.
 
-**1.7:** Enter the motor menu as shown in the image above, pressing on the "test motor direction" button and proceeding with the steps. Feel free to use your finger to gently determine the direction of the motor. Without the proper motor direction the drone will not be able to fly correctly as intended.
+**1.7:** Enter the motor menu as shown in the image above, pressing on the *Motor Direction* button and proceeding with the steps. Feel free to use your finger to gently determine the direction of the motor. Without the proper motor direction the drone will not be able to fly correctly as intended.
 
 ## Step 2: Connect RX and RC  
 - (~ 15 mins)

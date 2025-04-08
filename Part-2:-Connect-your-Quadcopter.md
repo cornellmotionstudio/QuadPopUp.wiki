@@ -145,7 +145,7 @@ The "PIDs" are a set of tuning parameters that affect the operation of the PID c
 
 The overall goal of the PID controller is to bring the quadcopter's rotation rate in all three axes to the rate that you are controlling with your stick. An error is computed from the difference between the target rotation rate and the actual one measured by sensors, and the controller tries to minimize as much error as possible. An overview o
 
-### Tuning Parameters Overview
+### PID Parameters
 
 #### P (Proportional)
 The proportional term controls how strongly the quadcopter reacts to deviations from the target angle or rotation rate. If it’s too low, the quadcopter will respond sluggishly and be hard to stabilize. If it’s too high, it may become unstable and start to oscillate rapidly due to overcorrection.

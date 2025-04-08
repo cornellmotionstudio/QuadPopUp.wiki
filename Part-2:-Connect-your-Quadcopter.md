@@ -138,5 +138,22 @@ __3.5:__ Push the throttle stick up until the drone has enough thrust to self-le
 
 __3.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
+## Extra: An Introduction to PID and Betaflight
+On your quadcopter, every aspect of flight dynamics is controlled by a PID controller internal to the flight controller. This is an algorithm which is responsible for reacting to stick inputs and keeping the quadcopter stable using sensor measurements from gyroscopes and accelerometers. It corrects for error over time and provides a closed loop control system for the quadcopter to fly optimally. 
 
+The "PIDs" are a set of tuning parameters that affect the operation of the PID controller. There is no one standard PID setting on every quadcopter, as the physical construction of every drone is unique and has different flight dynamics. For the purpose of this activity, we have provided a standard PID tuning that works generally well on this frame. In other drones, some trial and error is required to find the best performing PID settings.
 
+The overall goal of the PID controller is to bring the quadcopter's rotation rate in all three axes to the rate that you are controlling with your stick. An error is computed from the difference between the target rotation rate and the actual one measured by sensors, and the controller tries to minimize as much error as possible. An overview o
+
+### Tuning Parameters Overview
+
+#### P (Proportional)
+The proportional term controls how strongly the quadcopter reacts to deviations from the target angle or rotation rate. If it’s too low, the quadcopter will respond sluggishly and be hard to stabilize. If it’s too high, it may become unstable and start to oscillate rapidly due to overcorrection.
+
+#### I (Integral)
+The integral term addresses small, persistent errors over time. A low I value can lead to slow drifting, while a high I value might cause the quadcopter to oscillate at a lower frequency as it overcompensates for accumulated error.
+
+#### D (Derivative)
+The derivative term enhances stability by reacting to how quickly the error is changing. If the error is decreasing rapidly, the D term reduces the correction effort to prevent overshooting and helps the quadcopter settle smoothly.
+
+### Tuning PID on Betaflight

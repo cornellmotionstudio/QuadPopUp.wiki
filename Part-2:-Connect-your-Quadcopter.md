@@ -7,7 +7,7 @@
 - (~ 30-45 mins)
 - Quick overview of quadcopter aerodynamics
 - Pre-loaded firmware and configurations that work best from our findings
-- Cool to see gyroscope outputting data in real-time in betaflight & other sensors
+- Observe gyroscope outputting data in real-time in betaflight & other sensors
 - Students spin up motors to verify that they are spinning in the right direction
 
 > OVERVIEW OF QUADCOPTER AERODYNAMICS FROM THE BOARD; INCLUDE DIGITAL VERSION OF PICTURES 
@@ -61,10 +61,6 @@ Right-click to download the [BetaFlight Configuration File](https://downgit.gith
 <p align="center">
 <img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
-
-* Brief explanation of pre-loaded firmware and configurations
-
-* 
 
 ## Connect RX and RC  
 - (~ 15 mins)

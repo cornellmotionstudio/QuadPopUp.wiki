@@ -51,14 +51,17 @@ BetaFlight is used because it gives a lot of control and customization, particul
 
 **1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
 
-> [!NOTE] 
+> [!IMPORTANT] 
 > If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">
 </p>
 
-**1.5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver and its buttons along with the tune on the drone to ensure it works well with the gimbal.
+**1.5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver to understand the controller along with the tune on the drone to ensure it works well with the gimbal.
+
+> [!NOTE]
+> A Betaflight configuration file is a text file that is a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for optimal performance and stability.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
@@ -89,7 +92,7 @@ __2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key 
 __2.3:__ Select `ExpressLRS` from the tools menu and press enter to load it.
 
 __2.4:__ A `C` in the top right corner should be visible indicating the transmitter and receiver are connected and communicating. Additionally, the reciever will be solid green if a connection is made.
-- If there is no connection, ensure that the binding phrase for the controller and transmitter are the same. Additionally, ensure `Model Match` is enabled on both devices with the same ID. 
+- If there is no connection, ensure that the binding phrase for the controller and transmitter are the same. Additionally, ensure `Model Match` is enabled on both devices with the same ID.
 
 <img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="46%" height="46%">
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="40%" height="40%">

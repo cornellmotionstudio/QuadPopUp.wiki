@@ -11,7 +11,7 @@
 - Observe gyroscope outputting data in real-time in betaflight & other sensors
 - Students spin up motors to verify that they are spinning in the right direction
 
-**What is BetaFlight?**
+### What is BetaFlight?
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
@@ -24,6 +24,8 @@ With BetaFlight, you can:
 - Connect a remote control so you can fly it yourself.
 
 BetaFlight is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
+
+### Steps:
 
 **1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
@@ -49,7 +51,8 @@ BetaFlight is used because it gives a lot of control and customization, particul
 
 **1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
 
-> Note: If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
+> [!NOTE] 
+> If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">

@@ -9,7 +9,7 @@
 - Quick overview of quadcopter aerodynamics
 - Pre-loaded firmware and configurations that work best from our findings
 - Observe gyroscope outputting data in real-time in betaflight & other sensors
-- Students spin up motors to verify that they are spinning in the right direction
+- Motor direction verification
 
 ### What is BetaFlight?
 
@@ -25,7 +25,12 @@ With BetaFlight, you can:
 
 BetaFlight is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
 
-### Steps:
+### Flashing Custom Configuration:
+
+**1.0:** Before we begin it is vital to **remove the propellers**. 
+
+> [!CAUTION]
+> Failure to do the above may result in fingers getting chopped off when verifying motor direction.
 
 **1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
@@ -67,9 +72,11 @@ BetaFlight is used because it gives a lot of control and customization, particul
 <img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
 </p>
 
-**1.6:** Once the program is flashed, the functionality of the receiver can be verified. 
-- Power on the transmitter by holding down the button
-- Plug a battery into the drone
+### Verifying Receiver and Transmitter Can Communicate
+
+**1.6:** Once the program is flashed, the functionality of the receiver can be verified. First, turn on the remote controller (transmitter) by holding down the power button and pressing another button at the text prompt. Then, plug a battery into the drone while it is still connected to the BetaFlight configurator. Moving the controller should now change the position of the drone on the screen as in the image above.
+
+### Verifying Proper Motor Direction
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 6" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF6.png">
@@ -79,12 +86,14 @@ BetaFlight is used because it gives a lot of control and customization, particul
 <img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
 
+**1.7:** Enter the motor testing menu.
+
 ## Step 2: Connect RX and RC  
 - (~ 15 mins)
 - Connect drone to radio
 - Verify the drone's radio is receiving signals in BetaFlight
 
-### Connection Check 
+### Connection Check [Optional]
 __2.1:__ Plug your drone to battery and turn on the radio controller.
 
 __2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)

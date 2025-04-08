@@ -156,4 +156,8 @@ The integral term addresses small, persistent errors over time. A low I value ca
 #### D (Derivative)
 The derivative term enhances stability by reacting to how quickly the error is changing. If the error is decreasing rapidly, the D term reduces the correction effort to prevent overshooting and helps the quadcopter settle smoothly.
 
+All three parameters are combined in a PID computation algorithm on the quadcopter to minimize as much error between target and actual rotation rates. The figure below shows a high level diagram of how all three parameters contribute to a closed loop control system on the quadcopter.
+
+<img src="https://oscarliang.com/wp-content/uploads/2013/10/PID-quadcopter.jpg" width="70%" height="70%"><br>
+
 ### Tuning PID on Betaflight

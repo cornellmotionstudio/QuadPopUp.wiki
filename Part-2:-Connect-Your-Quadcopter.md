@@ -88,7 +88,7 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <!---- Connect drone to radio--->
 <!---- Verify the drone's radio is receiving signals in BetaFlight--->
 
-**Connection Check**
+<!----**Connection Check**--->
 __2.1:__ Plug your drone to battery and turn on the radio controller.
 
 __2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)

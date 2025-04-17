@@ -5,11 +5,28 @@
 
 Once the drone is assembled and functional, students can engage in hands-on exploration to deepen their understanding of **quadcopter dynamics, control systems, sensor feedback, and stability**. The **gimbal setup**, with a **ball joint and a rod allowing movement along the z-axis**, provides a controlled way to observe how the drone responds to forces and control inputs without full free-flight.
 
-**1. Radio Control (RC) Inputs and Stability**
+## 1. Radio Control (RC) Inputs and Stability
 
-**1.1** One at a time, apply **roll, pitch and yaw** inputs and observe how the drone responds while constrained by the gimbal.  If you need a refresher on which motion is which, check  [here](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-Your-Quadcopter#controller-drone-mapping).
+<!--- **1. Radio Control (RC) Inputs and Stability** --->
+
+**1.1** Apply **roll, pitch**, and **yaw** inputs one at a time, and observe how the drone responds while constrained by the gimbal. If you need a refresher on which motion is which, check [here](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-Your-Quadcopter#controller-drone-mapping).
+
+- Do you notice any oscillations or unexpected drift? Which direction seems the most/least stable? Do any axis tend to drift more or less than the others?
 
 **1.2** How does the drone respond to **small vs. large control inputs**?
+
+- Is there a difference in oscillation and drift now?
+
+## 2. System Dynamics and Resonance
+
+
+**2.1** Apply small, repeated inputs in a direction of your choice. What do you observe?
+
+**2.2** Use the leveling tool to keep the drone steady. Begin with a low throttle setting, then gradually increase it in small steps. Do you see any resonance effects?
+
+**2.3** What happens if you increase the drone mass or gimbal friction? 
+
+**2.4** How do air resistance affect the drone motion? How about disturbances (carefully poke the drone, but stay away from the blades).
 
 
 <!--- ## Guided Exploration --->

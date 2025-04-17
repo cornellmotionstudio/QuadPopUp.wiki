@@ -6,9 +6,6 @@
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
-<p align="center">
-<img width="300"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
-</p>
 Imagine the **flight controller** as the **brain of the drone** — and _BetaFlight_ is the software that tells the brain what to do.
 
 With _BetaFlight_, you can:
@@ -28,13 +25,19 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 
 **1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
-**1.2:** Open BetaFlight as represented by the icon above.
+**1.2:** Open BetaFlight by going on Desktop > double clicking on the icon shown below.
+
+<p align="center">
+<img width="300"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
+</p>
+
+**1.3:** With BetaFlight open, click on the command line interface tab, as represented by the red circle.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
 </p>
 
-**1.3:** With BetaFlight open, click on the command line interface tab, as represented by the red circle.
+**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 2" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF2.png">
@@ -44,27 +47,25 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <img width="800"  alt="BetaFlight Image 3" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF3.png">
 </p>
 
-**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
-
 > [!NOTE] 
 > If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
+
+**1.5:** At the prompt as shown below, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver to understand the controller along with the tune on the drone to ensure it works well with the gimbal.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">
 </p>
 
-**1.5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver to understand the controller along with the tune on the drone to ensure it works well with the gimbal.
-
 > [!NOTE]
-> A BetaFlight configuration file is a text file that is a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for optimal performance and stability.
+> A BetaFlight configuration file is a text file containing a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for performance and stability.
 
-### Verifying Receiver and Transmitter Can Communicate
+## Verifying Receiver and Transmitter Can Communicate
+
+**1.6:** Once the program is flashed, the functionality of the receiver can be verified. First, turn on the remote controller (transmitter) by holding down the power button and pressing another button at the text prompt. Then, plug a battery into the drone while it is still connected to the BetaFlight configurator. Moving the controller should now change the position of the drone on the screen as in the image b elow.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 5" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF5.png">
 </p>
-
-**1.6:** Once the program is flashed, the functionality of the receiver can be verified. First, turn on the remote controller (transmitter) by holding down the power button and pressing another button at the text prompt. Then, plug a battery into the drone while it is still connected to the BetaFlight configurator. Moving the controller should now change the position of the drone on the screen as in the image above.
 
 ### Verifying Proper Motor Direction
 

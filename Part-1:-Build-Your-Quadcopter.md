@@ -136,11 +136,9 @@ Motors soldered onto the frame:
 **Materials**
 * `2x` TPU frame guards
 * `1x` 3D-printed top base
-* `4x` 25mm standoffs
-* `6x` 20mm standoffs
-* `4x` M3x12 screws
-* `4x` M3x10 screws
-* `6x` M3x8 screws
+* `4x` 30mm standoffs
+* `6x` 20mm standoffs (already integrated into the frame)
+* `14x` M3x12 screws
 
 ## Building Instructions
 **3.1** Screw in the four 30mm standoffs to the top of the base using `4` `M3x12` screws.

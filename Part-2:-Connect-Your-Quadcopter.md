@@ -1,13 +1,8 @@
-![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
+# Step 1: Setting Up Drone with BetaFlight
 
-## Step 1: Setting Up Drone with BetaFlight
-- (~ 30-45 mins)
-- Quick overview of quadcopter aerodynamics
-- Pre-loaded firmware and configurations that work best from our findings
-- Observe gyroscope outputting data in real-time in betaflight & other sensors
-- Motor direction verification
+`Estimated time: 30-45 minutes.`
 
-### What is BetaFlight?
+## What is BetaFlight?
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
@@ -21,7 +16,7 @@ With BetaFlight, you can:
 
 BetaFlight is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
 
-### Flashing Custom Configuration:
+## Flashing Custom Configuration:
 
 **1.0:** Before we begin it is vital to **remove the propellers**. 
 
@@ -136,6 +131,9 @@ __3.5:__ Push the throttle stick up until the drone has enough thrust to self-le
 __3.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
 ## Extra: An Introduction to PID and Betaflight
+
+![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
+
 On your quadcopter, every aspect of flight dynamics is controlled by a PID controller internal to the flight controller. This is an algorithm which is responsible for reacting to stick inputs and keeping the quadcopter stable using sensor measurements from gyroscopes and accelerometers. It corrects for error over time and provides a closed loop control system for the quadcopter to fly optimally. 
 
 The "PIDs" are a set of tuning parameters that affect the operation of the PID controller. There is no one standard PID setting on every quadcopter, as the physical construction of every drone is unique and has different flight dynamics. For the purpose of this activity, we have provided a standard PID tuning that works generally well on this frame. In other drones, some trial and error is required to find the best performing PID settings.

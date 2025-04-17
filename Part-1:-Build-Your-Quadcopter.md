@@ -66,11 +66,13 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 <img width="200" alt="frame06" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame06.jpg">
 </p>
 
-1.4 Repeat steps 1 to 3 for each motor.
+**1.4 Repeat steps 1 to 3 for each motor.**
 
 ## Step 2: Motors and ESC
 
-> Ensure you have short circuit prevention.
+> [!CAUTION]
+
+> Ensure you have short circuit prevention before you continue.
 
 `Estimated time: 30 minutes to an hour.`
 

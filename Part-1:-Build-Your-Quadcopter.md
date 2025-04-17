@@ -90,6 +90,7 @@ Introduction to soldering station:
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true)
 
+> [!CAUTION]
 > If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
 
 Motors soldered onto the frame:

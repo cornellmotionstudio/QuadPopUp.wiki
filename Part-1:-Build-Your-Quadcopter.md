@@ -41,6 +41,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `1x` Wire cutter 
 
+  * `1x` Tweezers
+
 ### Frame Assembly
 
 

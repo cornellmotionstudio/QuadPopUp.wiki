@@ -1,1 +1,1 @@
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotionStudioLogo.png)
+@ 2025 | Motion Studio

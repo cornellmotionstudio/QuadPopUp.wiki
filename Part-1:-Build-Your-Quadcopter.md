@@ -95,7 +95,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 * Attach the motor to the adapter with the screws provided in the motor kit.
 
 2.2 Attach the motors to the frame.
-* Using `M3 nuts`, attach the motors to the frame.
+* Using `M3 x 12`, attach the motors to the frame.
 * Using zip-ties, align and secure the motors wires __underneath__ the frame arm.
 
 Screwing the motors underneath the frame arm:
@@ -147,17 +147,19 @@ Motors soldered onto the frame:
 * `6x` M3x8 screws
 
 ### Building Instructions
-3.1 Screw in the four 25mm standoffs to the top of the base using `4` `M3x10` screws.
+3.1 Screw in the four 30mm standoffs to the top of the base using `4` `M3x12` screws.
 
 3.2 Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.
 
-3.3 Insert the frame guards, aligning the top 2 holes with the 25mm standoffs on the bottom base of the drone.
+> This step might be already done for some of the kits
 
-3.4 Secure the center of each frame guard using `3` `M3x8` screws.
+3.3 Insert the frame guards, aligning the top 2 holes with the 30mm standoffs on the bottom base of the drone.
 
-3.5 Secure the edges of each frame guard using `4` `M3x12` screws.
+3.4 Secure the center of each frame guard using `3` `M3x12` screws.
 
-3.6 Mount the top base using `4` `M3x8` screws.
+3.5 Secure the edges of each frame guard using `2` `M3x12` screws.
+
+3.6 Mount the top base using `4` `M3x12` screws.
 
 3.7 Concluding the build
 * Attach the top plate to the frame with the screws provided in the kit.
@@ -195,7 +197,7 @@ Motors soldered onto the frame:
 * Gimbal 
   * Gimball ball
   * 3D printed gimbal ball holder
-  * `4x` M3x10 Screws 
+  * `4x` M3x12 Screws 
 
 ### Building Instructions
 5.1 Plug in the included cable into the ESC connector and flight controller connector. 

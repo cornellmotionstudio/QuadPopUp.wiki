@@ -1,0 +1,1 @@
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/motionStudioLogo.pdf)

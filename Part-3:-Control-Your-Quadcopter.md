@@ -1,18 +1,21 @@
-## Controlling the Drone
+# Time to Explore
 
-- Attach drone to a gimbal and have the students control it
+> [!CAUTION]
+> Ensure the drone is firmly attached to the gimbal.
 
-
-## Guided Exploration
-
-- What can they explore?
-- What can we ask them to further understanding?
+<!--- ## Guided Exploration --->
 
 Once the drone is assembled and functional, students can engage in hands-on exploration to deepen their understanding of **quadcopter dynamics, control systems, sensor feedback, and stability**. The **gimbal setup**, with a **ball joint and a rod allowing movement along the z-axis**, provides a controlled way to observe how the drone responds to forces and control inputs without full free-flight.
 
+
+<!--- - What else can you explore? --->
+<!--- - What can we ask them to further understanding? --->
+
+
+
 ---
 
-### What Can They Explore?
+# More ideas!
 
 #### 1. Gyroscope and Sensor Feedback in Betaflight
 - See real-time data from the **gyroscope and other sensors in Betaflight**.

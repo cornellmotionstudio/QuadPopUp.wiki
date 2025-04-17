@@ -85,6 +85,7 @@ Screwing the motors underneath the frame arm:
 
 2.3 Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 * Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments).
+* Use zip ties to keep wires organized. 
 
 Introduction to soldering station:
 
@@ -97,39 +98,23 @@ Motors soldered onto the frame:
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/attachedmotors.png?raw=true)
 
-2.4 Attach the propellers
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
-* All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
-
-2.5 Concluding 
-* Attach the top plate to the frame with the screws provided in the kit.
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3384.jpeg?raw=true)
-
-* Place the battery on top of the frame and secure it with a battery strap.
-
-2.6 Before testing the drone
+2.4 After soldering 
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
 
 > A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation.
 
-2.7 Attach the propeller in the correct orientations. Pay close attention to the direction of the leading edge (the direction the propeller is meant to spin); (also make sure you have 4 of the same types of propellers, different colors, but the same type) 
+2.5 Attach the propellers
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
+* All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
-* Use zip ties to keep wires organized. 
+> [!CAUTION]
+> Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
 
 <p align="center">
 <img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
 </p>
-
-2.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
-
-<p align="center">
-<img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
-</p>
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
 
 ## Step 3: Finalizing Assembly
 
@@ -144,11 +129,31 @@ Motors soldered onto the frame:
 
 ### Building Instructions
 3.1 Screw in the four 25mm standoffs to the top of the base using `4` `M3x10` screws.
+
 3.2 Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.
+
 3.3 Insert the frame guards, aligning the top 2 holes with the 25mm standoffs on the bottom base of the drone.
+
 3.4 Secure the center of each frame guard using `3` `M3x8` screws.
+
 3.5 Secure the edges of each frame guard using `4` `M3x12` screws.
+
 3.6 Mount the top base using `4` `M3x8` screws.
+
+3.7 Concluding the build
+* Attach the top plate to the frame with the screws provided in the kit.
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3384.jpeg?raw=true)
+
+* Place the battery on top of the frame and secure it with a battery strap.
+
+3.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
+
+<p align="center">
+<img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
+</p>
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
 
 ## Step 4: Mounting Drone to Gimbal
 

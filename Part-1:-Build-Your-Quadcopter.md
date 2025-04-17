@@ -6,10 +6,15 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * **Frame Components:**
   * `1x` Bottom Plate
+
   * `1x` Top Plate
+
   * `4x` Guard Extensions
+
   * `2x` Guards
+
   * `4x` Propellers
+
   * `4x` Motors
 
 * **Screws:**

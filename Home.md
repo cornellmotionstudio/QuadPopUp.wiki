@@ -11,13 +11,13 @@ This is a **guided hands-on experience**, so feel free to ask any available inst
 
 # Safety First
 
-Don’t let their size fool you — small drones can still be dangerous if proper precautions aren't followed. Keep an eye out for the three major hazards:
+Don’t let their size fool you — small drones can still be dangerous if proper precautions aren't followed. Keep an eye out for the **three major hazards**:
 
-Power – Handle batteries and connections with care.
+**Power** – Handle batteries and connections with care.
 
-Soldering – Always be cautious with hot tools.
+**Soldering** – Always be cautious with hot tools. __Never touch the metal parts__ of the soldering iron — it gets extremely hot. __Always hold it by the insulated handle__.
 
-Blades – Keep fingers and faces away from spinning propellers.
+**Blades** – Keep fingers and faces away from spinning propellers.
 
 > [!CAUTION]
 > If you see this icon in the instructions, read it!

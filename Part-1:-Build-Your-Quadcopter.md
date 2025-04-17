@@ -1,6 +1,6 @@
 # Step 1: Assembly (Base)
 
-`Estimated time: 30 minutes.`
+`Estimated time: 1 hour`
 
 We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments). You will need the following:
 
@@ -16,6 +16,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
   * `4x` Propellers
 
   * `4x` Motors
+
+  * `4x` Motor Caps 
 
 * **Screws:**
 
@@ -63,7 +65,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 <img width="400" alt="frame02" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame02.jpg">
 </p>
 
-**1.3** Screw in the guard extender and motor using 16 M3x12 hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
+**1.3** Screw in the guard extender and motor using `16x` `M3x12` hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
 
 <p align="center">
 <img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
@@ -86,19 +88,15 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 ## Building Instructions
 
-**2.1** Mount the motors to the adapters.
-* Place `M3 x 12` screws through the smaller diameter holes, ensuring the screw head rests inside the indentation.
-* Attach the motor to the adapter with the screws provided in the motor kit.
+**2.1** Wire organization
 
-**2.2** Attach the motors to the frame.
-* Using `M3 x 12`, attach the motors to the frame.
 * Using zip-ties, align and secure the motors wires __underneath__ the frame arm.
 
 Screwing the motors underneath the frame arm:
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/underneath.png?raw=true)
 
-**2.3** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
+**2.2** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 * Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments).
 * Use zip ties to keep wires organized. 
 
@@ -106,19 +104,20 @@ Introduction to soldering station:
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true)
 
-> [!CAUTION]
+> [!TIP]
 > If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
 
 Motors soldered onto the frame:
 
 ![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/attachedmotors.png?raw=true)
 
-**2.4** After soldering 
+**2.3** After soldering 
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
 
-> A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation.
+> [!NOTE]  
+> A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation. **TLDR; Motors beep when probes are on them, the battery doesn't.**
 
-**2.5** Attach the propellers
+**2.4** Attach the propellers
 * Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
 * All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
@@ -135,9 +134,13 @@ Motors soldered onto the frame:
 
 **Materials**
 * `2x` TPU frame guards
+
 * `1x` 3D-printed top base
+
 * `4x` 30mm standoffs
+
 * `6x` 20mm standoffs (already integrated into the frame)
+
 * `14x` M3x12 screws
 
 ## Building Instructions

@@ -39,13 +39,18 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 ### Frame Assembly
 
+
 1.0 Before you begin, ensure you have your frame in the correct orientation (see image below, LEFT).
+
+<p align="center">
+<img width="400"  alt="Correct frame orientation" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg">
+</p>
 
 1.1 Attach the guard extender, with the extruding piece sticking up & pointing in line with the frame. 
 
 <p align="center">
-<img width="350"  alt="Correct frame orientation" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg">
-
+<img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg">
+</p>
 <img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg">
 </p>
 

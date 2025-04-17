@@ -159,3 +159,15 @@ All three parameters are combined in a PID computation algorithm on the quadcopt
 ### Tuning PID on BetaFlight
 ![image](https://github.com/user-attachments/assets/d7f382e0-8bd4-40e3-9fa1-8bcf3e7e5e56)
 BetaFlight contains the ability to tune PID parameters through software. We encourage you to experiment with different PID values and with the sliders to see how the quadcopter adjusts to different tuning settings. Hovering over the question marks next to each slider provides a short explanation of how changing each parameter will affect flight dynamics. 
+
+# Troubleshooting
+(under construction)
+
+- Drone doesn't turn on
+
+- It is connected but motors won't spin
+
+- Turn drone/RC ON/OFF after disconnecting cable
+
+
+

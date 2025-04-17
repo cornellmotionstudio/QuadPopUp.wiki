@@ -63,7 +63,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 <img width="400" alt="frame02" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame02.jpg">
 </p>
 
-**1.3** Screw in the guard extender and motor using 16 M3x10 hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
+**1.3** Screw in the guard extender and motor using 16 M3x12 hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
 
 <p align="center">
 <img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">

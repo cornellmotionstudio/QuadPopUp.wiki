@@ -30,7 +30,7 @@ This activity has three parts:
 
 [Part 1: Build Your Quadcopter](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter) by assembling the 3D printed frame, attaching the motors, and connecting the electronics, including the flight controller and power system.
 
-[Part 2: Connect your Quadcopter](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-your-Quadcopter) to the _BetaFlight_ software, which serves as the flight control interface. From there, connect the radio controller, and use the software to tune the flight control settings.
+[Part 2: Connect Your Quadcopter](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-your-Quadcopter) to the _BetaFlight_ software, which serves as the flight control interface. From there, connect the radio controller, and use the software to tune the flight control settings.
 
 [Part 3: Control Your Quadcopter](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-3:-Control-Your-Quadcopter): it's time to play! We have some suggestions to get you started, but feel free to choose your own path.
 

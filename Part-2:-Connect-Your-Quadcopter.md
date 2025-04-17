@@ -69,6 +69,11 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 
 ### Verifying Proper Motor Direction
 
+> [!CAUTION]
+> Double-check propellers are **removed**. Failure to do so may result in loss of fingers.
+
+**1.7:** Enter the motor menu as shown in the image above, pressing on the *Motor Direction* button and proceeding with the steps. Feel free to use your finger to gently determine the direction of the motor. Without the proper motor direction the drone will not be able to fly correctly as intended.
+
 <p align="center">
 <img width="800"  alt="BetaFlight Image 6" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF6.png">
 </p>
@@ -77,17 +82,13 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <img width="800"  alt="BetaFlight Image 7" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF7.png">
 </p>
 
-> [!CAUTION]
-> Double-check propellers are **removed**. Failure to do so may result in loss of fingers.
+# Step 2: Connection Check: RX and RC 
+`Estimated time: 15 minutes.`
 
-**1.7:** Enter the motor menu as shown in the image above, pressing on the *Motor Direction* button and proceeding with the steps. Feel free to use your finger to gently determine the direction of the motor. Without the proper motor direction the drone will not be able to fly correctly as intended.
+<!---- Connect drone to radio--->
+<!---- Verify the drone's radio is receiving signals in BetaFlight--->
 
-## Step 2: Connect RX and RC [Optional]
-- (~ 15 mins)
-- Connect drone to radio
-- Verify the drone's radio is receiving signals in BetaFlight
-
-### Connection Check [Optional]
+**Connection Check**
 __2.1:__ Plug your drone to battery and turn on the radio controller.
 
 __2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)
@@ -100,7 +101,7 @@ __2.4:__ A `C` in the top right corner should be visible indicating the transmit
 <img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="46%" height="46%">
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="40%" height="40%">
 
-## Step 3: Controlling the Drone
+# Step 3: Controlling the Drone
 By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
 For safety purposes, please ensure your __propellors are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.

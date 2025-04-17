@@ -27,7 +27,9 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * **Tools:**
 
-  * `1x` M3 & M2 Screwdrivers 
+  * `1x` 2.5mm Hex Driver
+ 
+  * `1x` 2.0mm Hex Driver
 
   * `1x` 8mm Socket wrench
 

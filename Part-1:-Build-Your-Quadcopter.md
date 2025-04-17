@@ -9,8 +9,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
   * `1x` Top Plate
   * `4x` Guard Extensions
   * `2x` Guards
-
-* `1x` M3 & M2 Screwdrivers 
+  * `4x` Propellers
+  * `4x` Motors
 
 * **Screws:**
 
@@ -20,15 +20,15 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `4x` M3x16
 
-* `4x` Motors
+* **Tools:**
 
-* `1x` 5/16 Socket wrench
+  * `1x` M3 & M2 Screwdrivers 
 
-* `4x` Propellers
+  * `1x` 5/16 Socket wrench
 
-* `4x` Zip ties
+  * `4x` Zip ties
 
-* `1x` Wire cutter 
+  * `1x` Wire cutter 
 
 ## Frame Assembly
 

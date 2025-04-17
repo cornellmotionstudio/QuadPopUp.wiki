@@ -6,9 +6,9 @@
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
-Imagine the flight controller as the brain of the drone — and Betaflight is the software that tells the brain what to do.
+Imagine the **flight controller** as the **brain of the drone** — and _Betaflight_ is the software that tells the brain what to do.
 
-With BetaFlight, you can:
+With _BetaFlight_, you can:
 - Set up your drone so it knows how to control the motors.
 - Adjust how it flies, like making it more stable or more agile.
 - Choose flight modes, like auto-leveling or full manual control.

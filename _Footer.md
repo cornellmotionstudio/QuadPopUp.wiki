@@ -1,1 +1,1 @@
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/motionStudioLogo.pdf)
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotionStudioLogo.png)

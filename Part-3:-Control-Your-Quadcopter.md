@@ -29,6 +29,23 @@ Once the drone is assembled and functional, students can engage in hands-on expl
 **2.4** How do air resistance affect the drone motion? How about disturbances (carefully poke the drone, but stay away from the blades).
 
 
+## 3. PID Control
+
+**3.1** Damping 
+- Reconnect the drone to BetaFlight by plugging back the USB-C cable. 
+
+- Increase the **Damping** setting to the maximum. 
+
+- Disconnect the cable and restart the drone. Apply an input in a direction of your choice like you did in **1.1** 
+
+- Why did you choose this direction?
+
+- Does it oscillate more or less than before?
+
+**3.2** Do the same for tracking.
+
+**3.3** How does **PID tuning changes responsiveness** and affects (reduces or increases) unwanted oscillations?
+
 <!--- ## Guided Exploration --->
 
 

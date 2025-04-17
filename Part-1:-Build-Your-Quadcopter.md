@@ -148,7 +148,8 @@ Motors soldered onto the frame:
 
 **3.2** Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.
 
-> This step might be already done for some of the kits
+> [!NOTE]  
+> This step might be already done for some of the kits.
 
 **3.3** Insert the frame guards, aligning the top 2 holes with the 30mm standoffs on the bottom base of the drone.
 

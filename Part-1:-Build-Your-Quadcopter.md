@@ -2,7 +2,7 @@
 
 `Estimated time: 30 minutes.`
 
-We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments). To begin, you'll need the following:
+We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments). You will need the following:
 
 * **Frame Components:**
   * `1x` Bottom Plate
@@ -35,11 +35,11 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `1x` Wire cutter 
 
-## Frame Assembly
+### Frame Assembly
 
-1.0 Before you begin, ensure you have your frame in the correct orientation. 
+1.0 Before you begin, ensure you have your frame in the correct orientation -- see image below. 
 
-![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg)
+![Fig. 1.1 Correct frame orientation](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg)
 
 1.1 Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
 

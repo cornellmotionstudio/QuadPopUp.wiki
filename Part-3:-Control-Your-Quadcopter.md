@@ -5,12 +5,9 @@
 
 **1. Radio Control (RC) Inputs and Stability**
 
-1. One at a time, apply **roll, pitch and yaw** inputs and observe how the drone responds while constrained by the gimbal. 
+**1.1** One at a time, apply **roll, pitch and yaw** inputs and observe how the drone responds while constrained by the gimbal.  If you need a refresher on which motion is which, check  [here](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-Your-Quadcopter#controller-drone-mapping).
 
-> [!IMPORTANT]
->  If you need a refresher on which motion is which, check  [here](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-Your-Quadcopter#controller-drone-mapping).
-
-2. How does the drone respond to **small vs. large control inputs**?
+**1.2** How does the drone respond to **small vs. large control inputs**?
 
 
 <!--- ## Guided Exploration --->

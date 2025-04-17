@@ -29,7 +29,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `1x` M3 & M2 Screwdrivers 
 
-  * `1x` 5/16 Socket wrench
+  * `1x` 8mm Socket wrench
 
   * `4x` Zip ties
 
@@ -154,7 +154,7 @@ Motors soldered onto the frame:
 
 * Place the battery on top of the frame and secure it with a battery strap.
 
-3.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
+3.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use the 8mm Socket Wrench)
 
 <p align="center">
 <img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
@@ -235,7 +235,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `1x` M3 & M2 Screwdrivers 
 
-  * `1x` 5/16 Socket wrench
+  * `1x` 8mm Socket wrench
 
   * `4x` Zip ties
 
@@ -358,7 +358,7 @@ Motors soldered onto the frame:
 
 * Place the battery on top of the frame and secure it with a battery strap.
 
-3.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use a 5/16 socket)
+3.8 Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use the 8mm Socket Wrench)
 
 <p align="center">
 <img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">

@@ -6,6 +6,9 @@
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
+<p align="center">
+<img width="300"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
+</p>
 Imagine the **flight controller** as the **brain of the drone** — and _BetaFlight_ is the software that tells the brain what to do.
 
 With _BetaFlight_, you can:
@@ -24,10 +27,6 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 > Remove the propellers! Failure to do so may result in fingers getting chopped off when verifying motor direction.
 
 **1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
-
-<p align="center">
-<img width="600"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
-</p>
 
 **1.2:** Open BetaFlight as represented by the icon above.
 

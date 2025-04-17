@@ -1,7 +1,3 @@
-Welcome to the Motion Studio! We're thrilled to introduce you to the world of drones. 
-
-This is an experimental experience, so we encourage you to ask any available instructors any questions throughout the building process. We hope you have a great time!
-
 ## Step 1: Assembly (Base)
 
 `Estimated time: 30 minutes.`

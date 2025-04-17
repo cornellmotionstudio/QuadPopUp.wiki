@@ -6,22 +6,22 @@
 
 [BetaFlight](https://betaflight.com/) is a free, open-source program that runs on the flight controller of the drone, which is responsible for keeping the drone stable and flying the way you want it to.
 
-Imagine the **flight controller** as the **brain of the drone** — and _Betaflight_ is the software that tells the brain what to do.
+Imagine the **flight controller** as the **brain of the drone** — and _BetaFlight_ is the software that tells the brain what to do.
 
 With _BetaFlight_, you can:
 - Set up your drone so it knows how to control the motors.
-- Adjust how it flies, like making it more stable or more agile.
-- Choose flight modes, like auto-leveling or full manual control.
+- Adjust how it flies, for example making it more stable or more agile.
+- Choose flight modes, for example auto-leveling or full manual control.
 - Connect a remote control so you can fly it yourself.
 
-BetaFlight is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
+_BetaFlight_ is used because it gives a lot of control and customization, particularly for hobbyists building their own drones.
 
 ## Flashing Custom Configuration:
 
 **1.0:** Before we begin it is vital to **remove the propellers**. 
 
 > [!CAUTION]
-> Failure to do the above may result in fingers getting chopped off when verifying motor direction.
+> Remove the propellers! Failure to do so may result in fingers getting chopped off when verifying motor direction.
 
 **1.1:** Connect the drone to the Motion Studio PC by plugging the USB-C cable into the flight controller of the drone you just finished building and setting up.
 
@@ -29,7 +29,7 @@ BetaFlight is used because it gives a lot of control and customization, particul
 <img width="600"  alt="BetaFlight Image 1" src="https://repository-images.githubusercontent.com/37060852/8fb9bb80-95a4-11e9-8414-c54a38e395c1">
 </p>
 
-**1.2:** Open Betaflight as represented by the icon above.
+**1.2:** Open BetaFlight as represented by the icon above.
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
@@ -47,7 +47,7 @@ BetaFlight is used because it gives a lot of control and customization, particul
 
 **1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the downloads folder called *PopUp_BF_Config.txt*. 
 
-> [!IMPORTANT] 
+> [!NOTE] 
 > If the file is not in the downloads folder it can downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
 
 <p align="center">
@@ -57,7 +57,7 @@ BetaFlight is used because it gives a lot of control and customization, particul
 **1.5:** At the prompt as shown above, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver to understand the controller along with the tune on the drone to ensure it works well with the gimbal.
 
 > [!NOTE]
-> A Betaflight configuration file is a text file that is a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for optimal performance and stability.
+> A BetaFlight configuration file is a text file that is a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for optimal performance and stability.
 
 ### Verifying Receiver and Transmitter Can Communicate
 
@@ -130,7 +130,7 @@ __3.5:__ Push the throttle stick up until the drone has enough thrust to self-le
 
 __3.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
-## Extra: An Introduction to PID and Betaflight
+## Extra: An Introduction to PID and BetaFlight
 
 ![Quadcopter Aerodynamics](https://media.licdn.com/dms/image/v2/D5612AQGXkKWpD_gnHA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1691307198694?e=1747267200&v=beta&t=1klgtCi5eeGGqnyXNlCzf5G1b6DbZIeh5YoUZuQ68tc)
 
@@ -155,6 +155,6 @@ All three parameters are combined in a PID computation algorithm on the quadcopt
 
 <img src="https://oscarliang.com/wp-content/uploads/2013/10/PID-quadcopter.jpg" width="70%" height="70%"><br>
 
-### Tuning PID on Betaflight
+### Tuning PID on BetaFlight
 ![image](https://github.com/user-attachments/assets/d7f382e0-8bd4-40e3-9fa1-8bcf3e7e5e56)
-Betaflight contains the ability to tune PID parameters through software. We encourage you to experiment with different PID values and with the sliders to see how the quadcopter adjusts to different tuning settings. Hovering over the question marks next to each slider provides a short explanation of how changing each parameter will affect flight dynamics. 
+BetaFlight contains the ability to tune PID parameters through software. We encourage you to experiment with different PID values and with the sliders to see how the quadcopter adjusts to different tuning settings. Hovering over the question marks next to each slider provides a short explanation of how changing each parameter will affect flight dynamics. 

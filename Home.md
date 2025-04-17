@@ -1,10 +1,8 @@
 Welcome to the Motion Studio! 
 
-
 <p align="center">
 <img width="400"  alt="Motion Studio" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MSlogo.jpg">
 </p>
-
 
 We're thrilled to introduce you to the world of drones.
 

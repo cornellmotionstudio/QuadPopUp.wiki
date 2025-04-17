@@ -104,10 +104,10 @@ __2.4:__ A `C` in the top right corner should be visible indicating the transmit
 # Step 3: Controlling the Drone
 By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
-For safety purposes, please ensure your __propellors are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.
+For safety purposes, please ensure your __propellers are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.
 
-> [!WARNING]
-> It's important to stay safe while flying. Remember to use the panic switch on your battery connection in case of an emergency. 
+> [!CAUTION]
+> Stay safe while flying. Use the panic switch on your battery connection in case of an emergency. 
 
 ### Important Controller Buttons
 <img src="https://github.com/user-attachments/assets/afaf0bf2-609d-46ec-87bc-6c60ad69a398" width="45%" height="45%"><br>

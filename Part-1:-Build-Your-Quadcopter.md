@@ -19,11 +19,15 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * **Screws:**
 
-  * `16x` M3x12
-
-  * `6x` M3x12
+  * `30x` M3x12
 
   * `4x` M3x16
+
+  * `4x` M3 Nuts (already embedded in frame)
+
+  * `4x` 30mm Standoffs
+
+  * `6x` 20mm Standoffs (already embedded in guards)
 
 * **Tools:**
 

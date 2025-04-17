@@ -3,6 +3,8 @@
 > [!CAUTION]
 > Ensure the drone is firmly attached to the gimbal.
 
+Once the drone is assembled and functional, students can engage in hands-on exploration to deepen their understanding of **quadcopter dynamics, control systems, sensor feedback, and stability**. The **gimbal setup**, with a **ball joint and a rod allowing movement along the z-axis**, provides a controlled way to observe how the drone responds to forces and control inputs without full free-flight.
+
 **1. Radio Control (RC) Inputs and Stability**
 
 **1.1** One at a time, apply **roll, pitch and yaw** inputs and observe how the drone responds while constrained by the gimbal.  If you need a refresher on which motion is which, check  [here](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-2:-Connect-Your-Quadcopter#controller-drone-mapping).
@@ -11,8 +13,6 @@
 
 
 <!--- ## Guided Exploration --->
-
-Once the drone is assembled and functional, students can engage in hands-on exploration to deepen their understanding of **quadcopter dynamics, control systems, sensor feedback, and stability**. The **gimbal setup**, with a **ball joint and a rod allowing movement along the z-axis**, provides a controlled way to observe how the drone responds to forces and control inputs without full free-flight.
 
 
 <!--- - What else can you explore? --->

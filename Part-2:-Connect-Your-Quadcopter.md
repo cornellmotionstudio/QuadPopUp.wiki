@@ -37,7 +37,7 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
 </p>
 
-**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the **Desktop > Quad PopUp** folder named*PopUp_BF_Config.txt*. 
+**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the **Desktop > Quad PopUp** folder named *PopUp_BF_Config.txt*. 
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 2" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF2.png">

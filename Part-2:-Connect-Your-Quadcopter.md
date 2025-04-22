@@ -37,24 +37,24 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <img width="800"  alt="BetaFlight Image 1" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF1.png">
 </p>
 
-**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the **Desktop > Quad PopUp** folder named *PopUp_BF_Config.txt*. 
+**1.4:** With the command-line interface open, select the *Load from file* option, and load the file in the **Desktop > Quad PopUp > *PopUp_BF_Config.txt***. 
 
 <p align="center">
 <img width="800"  alt="BetaFlight Image 2" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF2.png">
 </p>
 
-<p align="center">
+<!--- <p align="center">
 <img width="800"  alt="BetaFlight Image 3" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF3.png">
-</p>
+</p>--->
 
 > [!NOTE] 
 > If the file is not in specified folder, it can be downloaded from [here](https://downgit.github.io/#/home?url=https://github.com/cornellmotionstudio/QuadPopUp/blob/master/PopUp_BF_Config.txt)
 
 **1.5:** At the prompt as shown below, press execute to load the custom configuration onto the flight controller. This will load the custom-configured file onto the drone's flight controller and configure the receiver to understand the controller along with the tune on the drone to ensure it works well with the gimbal.
 
-<!--- <p align="center">
+<p align="center">
 <img width="800"  alt="BetaFlight Image 4" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/BF4.png">
-</p> --->
+</p> 
 
 > [!NOTE]
 > A BetaFlight configuration file is a text file containing a full snapshot of how your drone is set up, so you can load it again later, copy it to another drone, or share it with others. This file was tuned by the Drone Squad given the specific drone you are building for performance and stability.

@@ -118,17 +118,20 @@ Motors soldered onto the frame:
 > A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation. **TLDR; Motors beep when probes are on them, the battery doesn't.**
 
 **2.4** Attach the propellers
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
+* Using the nuts provided with the motor kit, attach a propeller to each motor. 
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
+
+* Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). Refer to the figure below.
+
+[INSERT IMAFE]
+
 * All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
 > [!CAUTION]
 > Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
-
-<p align="center">
-<img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
-</p>
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/IMG20250424140139.jpg?raw=true)
 
 # Step 3: Finalizing Assembly
 

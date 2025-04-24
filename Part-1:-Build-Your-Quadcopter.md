@@ -124,13 +124,15 @@ Motors soldered onto the frame:
 
 * Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/IMG20250424140139.jpg?raw=true)
 
 * All four should be the same shape, and hence, color. Different propellers will result in a malfunctioning drone.
 
 <p align="center">
 <img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
 </p>
+
+![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
 
 # Step 3: Finalizing Assembly
 

@@ -161,13 +161,19 @@ All three parameters are combined in a PID computation algorithm on the quadcopt
 BetaFlight contains the ability to tune PID parameters through software. We encourage you to experiment with different PID values and with the sliders to see how the quadcopter adjusts to different tuning settings. Hovering over the question marks next to each slider provides a short explanation of how changing each parameter will affect flight dynamics. 
 
 # Troubleshooting
-(under construction)
 
-- Drone doesn't turn on
+Drone doesn’t power on
+• Ensure the battery is connected properly and fully charged
+• Check the power switch on the drone 
+• Verify USB connection to the computer or battery source if using USB power
 
-- It is connected but motors won't spin
+Drone is connected, but motors won’t spin
+• Confirm that the ESCs are properly calibrated
+• Check that the transmitter and receiver are correctly paired
+• Make sure the props are not stuck or blocked
+• Double-check the firmware has been uploaded successfully
 
-- Turn drone/RC ON/OFF after disconnecting cable
-
-
-
+Drone not responding after USB connection
+• Unplug the USB cable, turn the RC controller and drone OFF, then turn both ON again before reconnecting
+• Close all other apps using the USB port
+• Reconnect the USB and restart the calibration process if needed

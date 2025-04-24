@@ -162,18 +162,23 @@ BetaFlight contains the ability to tune PID parameters through software. We enco
 
 # Troubleshooting
 
-Drone doesn’t power on
-• Ensure the battery is connected properly and fully charged
-• Check the power switch on the drone 
-• Verify USB connection to the computer or battery source if using USB power
+What to do if...
 
-Drone is connected, but motors won’t spin
-• Confirm that the ESCs are properly calibrated
-• Check that the transmitter and receiver are correctly paired
-• Make sure the props are not stuck or blocked
-• Double-check the firmware has been uploaded successfully
+**Drone doesn’t power on**
 
-Drone not responding after USB connection
-• Unplug the USB cable, turn the RC controller and drone OFF, then turn both ON again before reconnecting
-• Close all other apps using the USB port
-• Reconnect the USB and restart the calibration process if needed
+-  Ensure the battery is connected properly and fully charged
+- Check the power switch on the drone 
+- Verify USB connection to the computer or battery source if using USB power
+
+**Drone is connected, but motors won't spin**
+
+- Confirm that the ESCs are properly calibrated
+- Check that the transmitter and receiver are correctly paired
+- Make sure the props are not stuck or blocked
+- Double-check the firmware has been uploaded successfully
+
+**Drone not responding after USB connection**
+
+- Unplug the USB cable, turn the RC controller and drone OFF, then turn both ON again before reconnecting
+- Close all other apps using the USB port
+- Reconnect the USB and restart the calibration process if needed

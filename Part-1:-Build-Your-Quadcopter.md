@@ -118,7 +118,7 @@ Motors soldered onto the frame:
 > A continuity test is an essential electrical check in any electronics project. This procedure can help prevent damage to your drone and ensure safe operation. **TLDR; Motors beep when probes are on them, the battery doesn't.**
 
 **2.4** Attach the propellers
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction.
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
 * All four should be the same color and shape. Different propellers will result in a malfunctioning drone.
 
 > [!CAUTION]

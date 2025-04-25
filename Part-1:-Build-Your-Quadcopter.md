@@ -93,8 +93,12 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * `1x` Soldering Iron + Station
 
+* `1x` Solder Fume Extractor
+
 * `1x` ESC (Electronic Speed Controller)
   * To distinguish the ESC from the flight controller, the ESC has the **battery connector** mounted to it. **Route this battery connector through the hole on the bottom frame prior to soldering**.
+  * <img src="https://github.com/user-attachments/assets/db7fed06-19b8-4a7e-b909-8518506bcfab" width="300">
+
 
 > [!CAUTION]
 > Ensure you have short circuit prevention before you continue.
@@ -115,11 +119,13 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 **Building Instructions**
 
+**2.0** Turn on the mounted solder fume extractor using the switch connected to its cable.
+
 **2.1** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 
 Motors soldered onto the frame:
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/attachedmotors.png?raw=true)
+<img src="https://github.com/user-attachments/assets/3cec0956-73b2-4881-ad4c-32c19a6b1a98" width="300">
 
 **2.2** After soldering 
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
@@ -150,6 +156,9 @@ Screwing the motors underneath the frame arm:
 **3.1** Insert `4x` `M3x20` hex screws through the bottom of the base
 
 **3.2** Mount the ESC through the previously inserted `M3x20` hex screws. Make sure the battery wires are routed through the rectangular hole on the base.
+
+<img src="https://github.com/user-attachments/assets/8d073140-e8e5-4796-b4e8-16de66972ab5" width="300">
+
 
 **3.3** Plug in the connection wire between the ESC and flight controller. Ensure the wire is pushed in tightly on both ends
 

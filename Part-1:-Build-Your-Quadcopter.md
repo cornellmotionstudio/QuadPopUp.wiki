@@ -22,11 +22,13 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * **Screws:**
 
-  * `30x` M3x12
+  * `30x` M3x12 Hex Screws
 
-  * `4x` M3x16
+  * `4x` M3x16 Hex Screws
 
-  * `4x` M3 Nuts (already embedded in frame)
+  * `4x` M3x20 Hex Screws (flight stack mounting)
+
+  * `8x` M3 Nuts (4 already embedded in frame, 4 in a separate box)
 
   * `4x` 30mm Standoffs
 
@@ -68,7 +70,9 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 <img width="400" alt="frame02" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame02.jpg">
 </p>
 
-**1.3** Screw in the guard extender and motor using `16x` `M3x12` hex screws (see photo for depth the screws should go) __Do NOT use the screws the motor came with__
+**1.3** Screw in the guard extender and motor using `16x` M3x12 hex screws (see photo for depth the screws should go). __Do NOT use the screws the motor came with__
+> [!NOTE]  
+> The images show two M3x12 hex screws inserted for each motor BUT you should screw in **all four M3x12 hex screws** for each motor!
 
 <p align="center">
 <img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
@@ -85,23 +89,32 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 # Step 2: Soldering motors onto the ESC
 `Estimated time: 30 minutes to an hour.`
 
+**Materials**
+
+* `1x` Soldering Iron + Station
+
+* `1x` ESC (Electronic Speed Controller)
+
 > [!CAUTION]
 > Ensure you have short circuit prevention before you continue.
 
-**Building Instructions**
+**Introduction to soldering station:**
 
-**2.1** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
+<img width="500" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true">
+
+> [!TIP]
+> If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
+
+**Soldering Precautions and Tips**
 * Solder all three wires of each motor to the corresponding pads on the ESC; use the image below as a reference [<sup>2</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments)
 * Note that the order of the three wires on each motor does not matter. You can change motor rotation direction in software later
 * Make sure to tin (put a light coat of solder on) the ESC contact points and the wire to make soldering easier
 * Solder temperature should be between 650-700 degrees Fahrenheit
+* Turn on the ventilation fan before soldering. Don't get toxic fumes in your body!
 
-Introduction to soldering station:
+**Building Instructions**
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true)
-
-> [!TIP]
-> If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
+**2.1** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 
 Motors soldered onto the frame:
 
@@ -124,24 +137,26 @@ Screwing the motors underneath the frame arm:
 # Step 3: Mounting the ESC + flight controller stack
 
 **Materials**
-* Flight controller
-  * Connection wire between the ESC and flight controller (inside box)
-* `4x` M3x20
+* `1x` Flight Controller
+  * `1x` Connection wire between the ESC and flight controller
+* `4x` M3x20 hex screws
 * `4x` M3 nuts
 
 **Building Instructions**
 
-3.1 Insert the `4x` M3x20 hex screws through the bottom of the base
+**3.1** Insert `4x` M3x20 hex screws through the bottom of the base
 
-3.2 Mount the ESC through the previously inserted M3x20 hex screws. Make sure the battery wires are routed through the rectangular hole on the base.
+**3.2** Mount the ESC through the previously inserted M3x20 hex screws. Make sure the battery wires are routed through the rectangular hole on the base.
 
-3.3 Plug in the connection wire between the ESC and flight controller. Ensure the wire is pushed in tightly on both ends
+**3.3** Plug in the connection wire between the ESC and flight controller. Ensure the wire is pushed in tightly on both ends
 
-3.3 Mount the flight controller onto M3x20 hex screws. Make sure the arrow on the flight controller is opposite to the battery connector
+**3.4** Mount the flight controller onto M3x20 hex screws. Make sure the arrow on the flight controller is opposite to the battery connector
 
-3.3 Secure the entire stack using the 4 M3 hex nuts to secure the `4x` M3x20 hex screws.
+**3.5** Secure the entire stack using the 4 M3 hex nuts to secure the `4x` M3x20 hex screws.
 
-# Step 4: Mounting the gimbal holder
+<img src="https://github.com/user-attachments/assets/fb82588b-7010-4fe2-bca0-cf26cbd4dd2e" width="400">
+
+# Step 4: Attaching the gimbal mount
 
 **Materials**
 
@@ -153,11 +168,11 @@ Screwing the motors underneath the frame arm:
 
 * `4x` M3 nuts (already embedded in frame)
 
-4.1 Insert the metal ball into the 3D-printed gimbal ball holder.
+**4.1** Insert the metal ball into the 3D-printed gimbal ball holder.
 
-4.2 Screw the metal ball and holder to the bottom of the base using 4 M3x10 screws.
+**4.2** Screw the metal ball and holder to the bottom of the base using 4 M3x10 screws.
 
-![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/5a666baae66ccb77a0b9fe206809e2d1d74c0dea/images/instruction-images/IMG_3383.jpeg)
+<img width="500" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/5a666baae66ccb77a0b9fe206809e2d1d74c0dea/images/instruction-images/IMG_3383.jpeg">
 
 # Step 5: Attaching the frame guards and top base
 **Materials**
@@ -169,65 +184,32 @@ Screwing the motors underneath the frame arm:
 
 * `6x` 20mm standoffs (already integrated into the frame)
 
-* `14x` M3x12 screws
+* `10x` M3x12 screws
 
 **Building Instructions**
 
-**5.1** Screw in the four 30mm standoffs to the top of the base using `4` `M3x12` screws.
+**5.1** Screw in the four 30mm standoffs to the bottom of the base using `4` `M3x12` screws.
 
-**5.2** Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.
+<img width="300" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3384.jpeg?raw=true">
+
+**5.2** Insert `6` 20mm standoffs into the empty holes on the bottom of the frame guards.
 
 > [!NOTE]  
 > This step might be already done for some of the kits.
 
+<img width="400" src="https://github.com/user-attachments/assets/09ea9f94-c5f4-46d7-9619-c1077293a1ed">
+
 **5.3** Insert the frame guards, aligning the top 2 holes with the 30mm standoffs on the bottom base of the drone.
 
-**5.4** Secure the center of each frame guard using `3` `M3x12` screws.
+**5.4** Secure the center of each frame guard using `2` `M3x12` screws (1 for each side).
 
-**5.5** Secure the edges of each frame guard using `2` `M3x12` screws.
+**5.5** Secure the edges of each frame guard using `4` `M3x12` screws (2 for each side).
 
-**5.6** Mount the top base using `4` `M3x12` screws.
+**5.6** Mount the top plate using `4` `M3x12` screws.
 
-**5.7** Concluding the build
-* Attach the top plate to the frame with the screws provided in the kit.
+**Your final drone should look like this (except without the propellors)!**
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3384.jpeg?raw=true)
-
-* Place the battery on top of the frame and secure it with a battery strap.
-
-**5.8** Tighten the nylon hex nut (in the small bag of fixtures the motor came with) onto the propeller until it won't spin anymore (use the 8mm Socket Wrench)
-
-<p align="center">
-<img width="600" alt="frame08" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame08.jpg">
-</p>
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/IMG_3382.jpeg?raw=true)
-
-# Step 6: Attach Propellers
-
-**6.1** Attach the propellers
-
-> [!CAUTION]
-> Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
-
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/IMG20250424140139.jpg?raw=true)
-
-* All four should be the same shape, and hence, color. Different propellers will result in a malfunctioning drone.
-
-<p align="center">
-<img width="600" alt="frame07" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame07.jpg">
-</p>
-
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/examplepropeller.png?raw=true)
-
-**Your final drone should look like this!**
-
-![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg)
-
-
-***
+<img width="500" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg">
 
 # Continuity Guide
 

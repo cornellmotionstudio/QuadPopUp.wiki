@@ -190,14 +190,15 @@ Motors soldered onto the frame:
 
 ***Building Instructions
 4.1 Insert the `4X` M3 hex hunts on the top of the base.
+
 4.2 Insert the ball into the 3D-printed gimbal ball holder. 
+
 4.3 Insert the `4x` M3 screws included in the ESC box on the bottom of the base.
+
 4.4 Slot the ESC in through on top side of the base, make sure the battery wires are routed through the rectangular hole on the base. 
 
 
-
-
-# Step 6: Receiver and Flight Controller 
+# Step 5: Receiver and Flight Controller 
 
 **Materials**
 * Flight controller

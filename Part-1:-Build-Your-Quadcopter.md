@@ -187,7 +187,7 @@ Motors soldered onto the frame:
 * ESC
   * `4x` M3 Screws (Included inside the ESC box)
 
-## Building Instructions
+***Building Instructions
 4.1 Insert the `4X` M3 hex hunts on the top of the base.
 4.2 Insert the ball into the 3D-printed gimbal ball holder. 
 4.3 Insert the `4x` M3 screws included in the ESC box on the bottom of the base.

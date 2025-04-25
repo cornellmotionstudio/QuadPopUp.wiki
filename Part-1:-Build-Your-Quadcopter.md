@@ -56,7 +56,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 <p align="center">
 <img width="800"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
-[Fig. 1.0: frame facing UP (left) and DOWN (right)]
+Fig. 1.0: frame facing UP (left) and DOWN (right)
 </p>
 
 

@@ -89,7 +89,7 @@ _BetaFlight_ is used because it gives a lot of control and customization, partic
 <!---- Verify the drone's radio is receiving signals in BetaFlight--->
 
 <!----**Connection Check**--->
-__2.1:__ Plug your drone to battery and turn on the radio controller.
+__2.1:__ **Plug your drone to battery** (and ensure the battery switch is turned to green) and turn on the radio controller.
 
 __2.2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)
 
@@ -101,7 +101,24 @@ __2.4:__ A `C` in the top right corner should be visible indicating the transmit
 <img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="46%" height="46%">
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="40%" height="40%">
 
-# Step 3: Controlling the Drone
+# Step 3: Attaching the Propellors
+
+__3.1__ Attach the propellers as shown in the image below
+
+> [!CAUTION]
+> Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
+
+<img src="https://github.com/user-attachments/assets/567128ba-f035-48df-bb62-d51a818542f3" width="800">
+
+* All four propellors should be the same general shape (2 will be rotated the other direction), and hence, color. Different propellers will result in a malfunctioning drone.
+* Ensure the **top of the propellor** (facing the air) is **concave** and NOT convex. 
+* You may need to use a lot of pressure when tightening the propellors onto the motors. This is **normal**. You will know its fully tightened by ensuring that manually rotating the propellor with your finger also rotates the motor.
+
+> [!TIP]
+> After tightening the propellors, its good to **rerun a motor direction test** with the drone mounted on the gimbal and the red 3D printed drone-gimbal leveling tool in place. Ensure that you feel air thrusting from the bottom of the drone and not the top. 
+
+# Step 4: Flying and Controlling the Drone!
 By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
 For safety purposes, please ensure your __propellers are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.
@@ -119,19 +136,19 @@ A controller to drone position mapping diagram. Note how each stick controls eac
 
 ### Flying the Drone
 
-__3.0:__ Disconnect USB. 
+__4.0:__ Disconnect USB and turn the battery switch off. Once fully off, repower the drone using the battery switch ensuring the USB cable is disconnected.
 
-__3.1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
+__4.1:__ Ensure your drone is in a level position on the gimbal prior to flying. Use the red 3D-printed drone-gimbal leveling tool to level the drone temporarily. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
 
-__3.2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
+__4.2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
 
-__3.3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
+__4.3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
 
-__3.4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
+__4.4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
 
-__3.5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the 3D printed leveling tool now. 
+__4.5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the red 3D-printed drone-gimbal leveling tool now. 
 
-__3.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
+__4.6:__ Experiment with controls and see how the drone reacts! A controller-drone mapping is shown in the sections above for help.
 
 ## Extra: An Introduction to PID and BetaFlight
 

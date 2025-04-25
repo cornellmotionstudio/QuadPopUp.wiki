@@ -52,22 +52,26 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 ---
 **Build Instructions**
 
-**1.0** Before you begin, ensure you have your frame in the correct orientation with four circular insets in the center facing above (see image below)
+**1.0** Before you begin, ensure you have your frame in the **correct orientation**: with four circular insets in the center facing above (see image below)
 
 <p align="center">
-<img width="400"  alt="Correct frame orientation" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg">
+<img width="400"  alt="Correct frame orientation" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/9565ef9eed90e507268ca93d103f7104f03a57e0/images/instruction-images/IMG_3378.jpeg"><br/>
+[Figure 1.0]
 </p>
+
 
 **1.1** Attach the guard extender, with the extruding piece sticking up & pointing in line with the frame. 
 
 <p align="center">
-<img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg">
+<img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
+[Figure 1.1]
 </p>
 
 **1.2** Attach the motor to the frame (with the wires pointing along the arm)
 
 <p align="center">
-<img width="400" alt="frame02" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame02.jpg">
+<img width="400" alt="MotorUp" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotorUp.jpg"><br/>
+[Figure 1.2]
 </p>
 
 **1.3** Screw in the guard extender and motor using `16x` `M3x12` hex screws (see photo for depth the screws should go). __Do NOT use the screws the motor came with__

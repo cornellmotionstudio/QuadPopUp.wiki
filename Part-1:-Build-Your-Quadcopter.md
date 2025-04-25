@@ -45,7 +45,9 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
   * `1x` Tweezers
 
-## Frame Assembly
+
+***
+### **Frame Assembly**
 
 **1.0** Before you begin, ensure you have your frame in the correct orientation (see image below, LEFT).
 
@@ -86,7 +88,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 > Ensure you have short circuit prevention before you continue.
 
 
-## Building Instructions
+**Building Instructions**
 
 **2.1** Wire organization
 

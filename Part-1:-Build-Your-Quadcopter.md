@@ -56,7 +56,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 <p align="center">
 <img width="800"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
-Fig. 1.0: frame facing UP (left) and DOWN (right)
+[Fig. 1.0]: Frame facing UP (left) and DOWN (right)
 </p>
 
 
@@ -64,14 +64,14 @@ Fig. 1.0: frame facing UP (left) and DOWN (right)
 
 <p align="center">
 <img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
-[Figure 1.1]
+[Fig. 1.1]
 </p>
 
 **1.2** Attach the motor to the frame (with the wires pointing along the arm)
 
 <p align="center">
 <img width="400" alt="MotorUp" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotorUp.jpg"><br/>
-[Figure 1.2]
+[Fig 1.2]
 </p>
 
 **1.3** Screw in the guard extender and motor using `16x` `M3x12` hex screws (see photo for depth the screws should go). __Do NOT use the screws the motor came with__
@@ -85,10 +85,13 @@ Fig. 1.0: frame facing UP (left) and DOWN (right)
 
 <p align="center">
 <img width="200" alt="frame05" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame05.jpg">
-<img width="200" alt="frame06" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame06.jpg">
+<img width="200" alt="frame06" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame06.jpg"><br/>
+[Fig 1.3]
 </p>
 
 **1.4** Repeat steps **1.1-1.3** for each motor.
+
+---
 
 # Step 2: Soldering motors onto the ESC
 `Estimated time: 30 minutes to an hour.`

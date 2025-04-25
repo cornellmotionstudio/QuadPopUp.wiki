@@ -149,7 +149,7 @@ Motors soldered onto the frame:
 
 * `14x` M3x12 screws
 
-## Building Instructions
+**Building Instructions***
 **3.1** Screw in the four 30mm standoffs to the top of the base using `4` `M3x12` screws.
 
 **3.2** Insert `3` 20mm standoffs into the empty holes on the bottom of the frame guards.

@@ -138,7 +138,7 @@ A controller to drone position mapping diagram. Note how each stick controls eac
 
 __4.0:__ Disconnect USB and turn the battery switch off. Once fully off, repower the drone using the battery switch ensuring the USB cable is disconnected.
 
-__4.1:__ Ensure your drone is in a level position on the gimbal prior to flying. Use the red 3D-printed drone-gimbal leveling tool to level the drone temporarily. For reference, the battery connector side is the back of your drone. Use the 3D printed leveling tool to help keep the drone initially level.
+__4.1:__ Ensure your drone is in a level position on the gimbal prior to flying. For reference, the battery connector side is the back of your drone. Use the red 3D-printed drone-gimbal leveling tool to level the drone temporarily.
 
 __4.2:__ Power on your RC controller by holding the _On/Off_ button for at least 3 seconds. The controller will start talking and light up once turned on. 
 

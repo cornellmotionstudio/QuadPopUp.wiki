@@ -94,7 +94,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 * `1x` Soldering Iron + Station
 
 * `1x` ESC (Electronic Speed Controller)
-  * To distinguish the ESC from the flight controller, the ESC has the **battery connector** mounted to it. Route this battery connector through the hole on the bottom frame prior to soldering.
+  * To distinguish the ESC from the flight controller, the ESC has the **battery connector** mounted to it. **Route this battery connector through the hole on the bottom frame prior to soldering**.
 
 > [!CAUTION]
 > Ensure you have short circuit prevention before you continue.

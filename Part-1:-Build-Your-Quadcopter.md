@@ -194,7 +194,10 @@ Motors soldered onto the frame:
 4.3 Insert the `4x` M3 screws included in the ESC box on the bottom of the base.
 4.4 Slot the ESC in through on top side of the base, make sure the battery wires are routed through the rectangular hole on the base. 
 
-# Step 5: Receiver and Flight Controller 
+
+
+
+# Step 6: Receiver and Flight Controller 
 
 **Materials**
 * Flight controller
@@ -204,14 +207,22 @@ Motors soldered onto the frame:
   * 3D printed gimbal ball holder
   * `4x` M3x12 Screws 
 
-## Building Instructions
+**Building Instructions**
+
 5.1 Plug in the included cable into the ESC connector and flight controller connector. 
+
 5.2 Mount the flight controller onto the included M3 standoff screws. Could you make sure the arrow on the flight controller is facing forward/opposite the battery connector?
+
 5.3 Secure the entire stack using the 4 M3 hex wires.
+
 5.4 Insert the gimbal ball into the 3D-printed gimbal ball holder.
+
 5.5 Screw the gimbal ball and holder to the bottom of the base using 4 M3x10 screws.
 
 ![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/5a666baae66ccb77a0b9fe206809e2d1d74c0dea/images/instruction-images/IMG_3383.jpeg)
+
+
+# Step 6: Attach Propellers
 
 5.6 Attach propellers to the motors.
 
@@ -223,6 +234,9 @@ Motors soldered onto the frame:
 
 ![](https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg)
 
+
+
+***
 
 # Continuity Guide
 

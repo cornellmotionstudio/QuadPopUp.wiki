@@ -4,7 +4,7 @@
 
 We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https://github.com/cornellmotionstudio/QuadPopUp/wiki/Part-1:-Build-Your-Quadcopter#additional-comments). You will need the following:
 
-**Frame Components:**
+* **Frame Components:**
   
   * `1x` Bottom Plate
 

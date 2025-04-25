@@ -52,7 +52,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 ---
 **Build Instructions**
 
-**1.0** Before you begin, ensure you have your frame in the **correct orientation**: with four circular insets in the center facing UP (Fig. 1.1, LEFT) and the other side facing DOWN (Fig. 1.1, RIGHT)
+**1.0** Before you begin, ensure you have your frame in the **correct orientation**: with four circular insets in the center facing UP (Fig. 1.1, LEFT).
 
 <p align="center">
 <img width="800"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>

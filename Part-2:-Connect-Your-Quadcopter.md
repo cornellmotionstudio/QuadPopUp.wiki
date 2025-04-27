@@ -107,12 +107,15 @@ __3.1__ Attach the propellers as shown in the image below
 
 > [!CAUTION]
 > Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. You'll know it's in the right direction when the sharp parts of the propellers all face the same way (clockwise or counterclockwise). 
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. Each propellor is labeled with an acronym (FL - Front Left, FR - Front Right, RL - Rear Left, RR - Rear Right) indicating which motor they go on.
 
 <img src="https://github.com/user-attachments/assets/567128ba-f035-48df-bb62-d51a818542f3" width="800">
 
-* All four propellors should be the same general shape (2 will be rotated the other direction), and hence, color. Different propellers will result in a malfunctioning drone.
-* Ensure the **top of the propellor** (facing the air) is **concave** and NOT convex. 
+<img src="https://github.com/user-attachments/assets/a0784953-798e-4495-86eb-c5dded00e70f" width="800">
+
+
+* Ensure the **top of the propellor** (facing the air) has text readable on the top.
+* The diagonal propellors should be the same as each other. 
 * You may need to use a lot of pressure when tightening the propellors onto the motors. This is **normal**. You will know its fully tightened by ensuring that manually rotating the propellor with your finger also rotates the motor.
 
 > [!TIP]

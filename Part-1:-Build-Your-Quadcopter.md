@@ -254,7 +254,7 @@ Screwing the motors underneath the frame arm:
 **Your final drone should look like this (except without the propellors)!**
 
 <p align="center">
-<img  width="400" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg">
+<img  width="800" src="https://raw.githubusercontent.com/cornellmotionstudio/QuadPopUp/b18103d54de56a0ac783a3cedd11626bd571e049/images/instruction-images/IMG_3391.jpeg">
 </p>
 
 # Continuity Guide

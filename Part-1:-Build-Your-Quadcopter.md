@@ -63,7 +63,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 **1.1** Attach the guard extender, with the extruding piece sticking up & pointing in line with the frame. 
 
 <p align="center">
-<img width="600"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
+<img width="300"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
 [Fig. 1.1]
 </p>
 

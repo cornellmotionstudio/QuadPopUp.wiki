@@ -55,7 +55,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 **1.0** Before you begin, ensure you have your frame in the **correct orientation**: with six metal hex insets in the center facing UP (Fig. 1.0, LEFT).
 
 <p align="center">
-<img width="800"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
+<img width="1000"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
 [Fig. 1.0]: Frame facing UP (left) and DOWN (right)
 </p>
 
@@ -63,14 +63,14 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 **1.1** Attach the guard extender, with the extruding piece sticking up & pointing in line with the frame. 
 
 <p align="center">
-<img width="400"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
+<img width="600"  alt="frame01" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame01.jpg"><br/>
 [Fig. 1.1]
 </p>
 
 **1.2** Attach the motor to the frame (with the wires pointing along the arm)
 
 <p align="center">
-<img width="400" alt="MotorUp" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotorUp.jpg"><br/>
+<img width="600" alt="MotorUp" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/MotorUp.jpg"><br/>
 [Fig 1.2]
 </p>
 
@@ -79,8 +79,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 > The images show two `M3x12` hex screws inserted for each motor BUT you should screw in **all four `M3x12` hex screws** for each motor!
 
 <p align="center">
-<img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
-<img width="400" alt="frame04" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame04.jpg">
+<img width="600" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
+<img width="600" alt="frame04" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame04.jpg">
 </p>
 
 <p align="center">

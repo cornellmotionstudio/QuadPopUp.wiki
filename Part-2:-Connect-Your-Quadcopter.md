@@ -101,30 +101,30 @@ __2.4:__ A `C` in the top right corner should be visible indicating the transmit
 <img src="https://www.expresslrs.org/assets/images/tx-internalLuaCheck.jpg" width="46%" height="46%">
 <img src="https://github.com/user-attachments/assets/9dfe48b3-a542-4b0f-8bf8-16938e4c8665" width="40%" height="40%">
 
-# Step 3: Attaching the Propellors
+# Step 3: Attaching the Propellers
 
 __3.1__ Attach the propellers as shown in the image below
 
 > [!CAUTION]
 > Only attach the propellers once you're **completely done** with your build. If making any changes to your drone, remove them before making changes.
-* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. Each propellor is labeled with an acronym (FL - Front Left, FR - Front Right, RL - Rear Left, RR - Rear Right) indicating which motor they go on.
+* Using the nuts provided with the motor kit, attach a propeller to each motor. Ensure they are facing the right direction. Each propeller is labeled with an acronym (FL - Front Left, FR - Front Right, RL - Rear Left, RR - Rear Right) indicating which motor they go on.
 
 <img src="https://github.com/user-attachments/assets/567128ba-f035-48df-bb62-d51a818542f3" width="800">
 
 <img src="https://github.com/user-attachments/assets/a0784953-798e-4495-86eb-c5dded00e70f" width="800">
 
 
-* Ensure the **top of the propellor** (facing the air) has text readable on the top.
-* The diagonal propellors should be the same as each other. 
-* You may need to use a lot of pressure when tightening the propellors onto the motors. This is **normal**. You will know its fully tightened by ensuring that manually rotating the propellor with your finger also rotates the motor.
+* Ensure the **top of the propeller** (facing the air) has text readable on the top.
+* The diagonal propellers should be the same as each other. 
+* You may need to use a lot of pressure when tightening the propellers onto the motors. This is **normal**. You will know its fully tightened by ensuring that manually rotating the propeller with your finger also rotates the motor.
 
 > [!TIP]
-> After tightening the propellors, its good to **rerun a motor direction test** with the drone mounted on the gimbal and the red 3D printed drone-gimbal leveling tool in place. Ensure that you feel air thrusting from the bottom of the drone and not the top. 
+> After tightening the propellers, its good to **rerun a motor direction test** with the drone mounted on the gimbal and the red 3D printed drone-gimbal leveling tool in place. Ensure that you feel air thrusting from the bottom of the drone and not the top. 
 
 # Step 4: Flying and Controlling the Drone!
 By default, your drone controller interface is configured to be flown in either _Horizon_ or _Angle_ flight modes. In _Horizon_ flight mode, the IMU (gyroscope and accelerometer) are used to help the drone maintain a level flight. When the controller sticks are returned to the center position (except for throttle), the drone enters a level state. In _Angle_ flight mode, the IMU is once again used to help maintain a level flight. However, when the controller sticks are returned to the center position, the drone maintains its previous state rather than releveling. Experiment between the two and explore differences in behaviors. 
 
-For safety purposes, please ensure your __propellers are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellors simultaneously.
+For safety purposes, please ensure your __propellers are securely screwed in and your gimbal ball is tightly mounted onto the stand__. Make sure you cannot move the motors without moving the propellers simultaneously.
 
 > [!CAUTION]
 > Stay safe while flying. Use the panic switch on your battery connection in case of an emergency. 
@@ -147,7 +147,7 @@ __4.2:__ Power on your RC controller by holding the _On/Off_ button for at least
 
 __4.3:__ Select your mode using the __SB__ Position Switch which has three possible positions. If the switch is pushed all the way to the back, your drone will be in _Angle_ mode. If the switch is pushed to the middle state, your drone will be in _Horizon_ mode. If it is pushed all the way to the front, the previously used mode will be maintained.
 
-__4.4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellors should start spinning at a low speed.
+__4.4:__ Pull the throttle stick all the way down and then push down on the __SA__ Self-Locking Switch. The drone's propellers should start spinning at a low speed.
 
 __4.5:__ Push the throttle stick up until the drone has enough thrust to self-level. Remove the red 3D-printed drone-gimbal leveling tool now. 
 

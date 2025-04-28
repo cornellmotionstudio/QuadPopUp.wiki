@@ -134,11 +134,11 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 **2.1** Solder the motors to the Electronic Speed Controller (ESC) and battery connection.
 
-Motors soldered onto the frame:
+Motors soldered onto the frame (LEFT) and annotated ESC to help you visualize the connections:
 
 <p align="center">
 <img  width="400" src="https://github.com/user-attachments/assets/3cec0956-73b2-4881-ad4c-32c19a6b1a98">
-<img  width="400" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/annotatedcontroller.png?raw=true">)
+<img  width="350" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/annotatedcontroller.png?raw=true">)
 </p>
 
 
@@ -300,7 +300,7 @@ c. Check all critical points *even if they appear visually correct.*
 
 ![image](https://github.com/user-attachments/assets/fc785f7c-8345-427e-9e7e-5cd3cc469c08)
 
-Annotated motor controller to help you visualize the schematic's application:
+
 
 
 

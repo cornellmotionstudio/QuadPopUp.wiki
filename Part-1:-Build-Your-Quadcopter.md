@@ -55,7 +55,7 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 **1.0** Before you begin, ensure you have your frame in the **correct orientation**: with six metal hex insets in the center facing UP (Fig. 1.0, LEFT).
 
 <p align="center">
-<img width="1000"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
+<img width="1200"  alt="Correct frame orientation" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/instruction-images/FaceUpDown.jpg"><br/>
 [Fig. 1.0]: Frame facing UP (left) and DOWN (right)
 </p>
 
@@ -104,15 +104,19 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 * `1x` ESC (Electronic Speed Controller)
   * To distinguish the ESC from the flight controller, the ESC has the **battery connector** mounted to it. **Route this battery connector through the hole on the bottom frame prior to soldering**.
-  * <img src="https://github.com/user-attachments/assets/db7fed06-19b8-4a7e-b909-8518506bcfab" width="300">
 
+<p align="center">
+<img width="400" alt="frame05"src="https://github.com/user-attachments/assets/db7fed06-19b8-4a7e-b909-8518506bcfab" >
+</p>
 
 > [!CAUTION]
 > Ensure you have short circuit prevention before you continue.
 
 **Introduction to soldering station:**
 
+<p align="center">
 <img width="500" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/solderingstation.png?raw=true">
+</p>
 
 > [!TIP]
 > If you have no experience with soldering, [watch this quick guide](https://youtu.be/Qps9woUGkvI?si=3Lc_rLOdeL7FdJ1S).
@@ -132,7 +136,11 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 
 Motors soldered onto the frame:
 
-<img src="https://github.com/user-attachments/assets/3cec0956-73b2-4881-ad4c-32c19a6b1a98" width="300">
+<p align="center">
+<img  width="400" src="https://github.com/user-attachments/assets/3cec0956-73b2-4881-ad4c-32c19a6b1a98">
+<img  width="400" src="https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/annotatedcontroller.png?raw=true">)
+</p>
+
 
 **2.2** After soldering 
 * Perform [continuity testing](https://github.com/cornellmotionstudio/DylanDronev2/wiki/Continuity-Guide) on your soldered motors. This must be done almost every time connections are re-soldered onto the drone. **This is essential for safety and prevents short circuiting.**
@@ -294,6 +302,5 @@ c. Check all critical points *even if they appear visually correct.*
 
 Annotated motor controller to help you visualize the schematic's application:
 
-![](https://github.com/cornellmotionstudio/QuadPopUp/blob/master/images/annotatedcontroller.png?raw=true)
 
 

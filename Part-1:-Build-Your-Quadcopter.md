@@ -79,8 +79,8 @@ We'll begin by assembling the frame and attaching the motors[<sup>1</sup>](https
 > The images show two `M3x12` hex screws inserted for each motor BUT you should screw in **all four `M3x12` hex screws** for each motor!
 
 <p align="center">
-<img width="600" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
-<img width="600" alt="frame04" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame04.jpg">
+<img width="400" alt="frame03" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame03.jpg">
+<img width="400" alt="frame04" src="https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/frame04.jpg">
 </p>
 
 <p align="center">
